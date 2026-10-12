@@ -1,17 +1,17 @@
 export const siteConfig = {
-  name: "LINTA",
+  name: "ANH ZORVENA",
   tagline: "Care for What You Wear",
   description:
     "Premium laundry and garment care tools. Defuzzers, folding boards, shoe care, lint removers, and travel laundry kits.",
-  url: "https://linta.com",
-  email: "support@linta.com",
-  phone: "+1 (800) 555-0142",
+  url: "https://anhzorvena.com",
+  email: "support@anhzorvena.com",
+  phone: "",
   address: {
-    line1: "3245 Ironwood Drive",
-    line2: "Suite 200",
-    city: "Wilmington",
-    state: "DE",
-    zip: "19801",
+    line1: "9980 S 300 W",
+    line2: "STE 700",
+    city: "Sandy",
+    state: "UT",
+    zip: "84070",
     country: "United States",
   },
   shipping: {
@@ -25,17 +25,17 @@ export const siteConfig = {
   legal: {
     returnsWindowDays: 7,
     warrantyYears: 1,
-    stateOfIncorporation: "Delaware",
-    entityName: "LINTA LLC",
+    stateOfIncorporation: "",
+    entityName: "ANH ZORVENA LLC",
     arbitrationBody: "JAMS",
     arbitrationRules: "JAMS Streamlined Arbitration Rules",
     liabilityCap: "Amount paid for the product(s)",
   },
   social: {
-    instagram: "https://instagram.com/linta",
-    facebook: "https://facebook.com/linta",
-    tiktok: "https://tiktok.com/@linta",
-    pinterest: "https://pinterest.com/linta",
+    instagram: "",
+    facebook: "",
+    tiktok: "",
+    pinterest: "",
   },
 };
 

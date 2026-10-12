@@ -1,0 +1,70 @@
+(node:281547) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/cart-pricing.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ saved carts use current variant prices without losing quantities or products (2.156227ms)
+(node:281554) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/checkout-origin.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical and real scan storefronts can start their own checkout (1.443501ms)
+✔ cross-host, absent and untrusted checkout origins remain blocked (0.493889ms)
+(node:281561) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/checkout-recovery.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ failed saved-order restoration blocks new checkout until a retry resolves it (1.515683ms)
+✔ responses belonging to an abandoned checkout generation are ignored (0.403435ms)
+(node:281568) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/payment-messages.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ decline, AVS, CVV and expiry reasons are distinct and safe (2.14128ms)
+✔ incomplete card form is rejected locally before tokenization (0.71895ms)
+✔ processor setup error 30 is not presented as a cardholder bank decline (0.663606ms)
+✔ terminal responses continue polling until queued transaction verification completes (0.253769ms)
+(node:281575) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/payment-store.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ durable idempotency and session ownership (8.699646ms)
+✔ webhook dedup persists, does not replace original event (2.936815ms)
+✔ partial refunds accumulate and duplicate notifications do not double count (14.491829ms)
+✔ voiding a pending refund restores authoritative charge state (9.967086ms)
+✔ expired order cannot acquire the charge lock (7.535082ms)
+✔ attempted unresolved order yields to newer pending orders (7.562849ms)
+✔ late charge response cannot downgrade an already verified webhook capture (8.535742ms)
+✔ repeatedly failing events yield to new events and retain exhausted events for review (109.515198ms)
+(node:281582) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/payment-verification.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ payment confirmation requires both exact invoice and authoritative amount (3.825993ms)
+✔ charge payload contains opaque data and no raw card fields (0.670934ms)
+✔ partial settlement is not accepted as full order payment (0.423952ms)
+(node:281589) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/payment-webhook-flow.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ webhook -> verified gateway state -> persistent customer failure reason (103.381769ms)
+✔ transaction details correct a generic decline to the processor setup failure (14.076422ms)
+✔ failed immediate lookup remains pending until worker corrects the decline reason (26.299682ms)
+✔ refund arriving before original charge association is recovered instead of discarded (27.795367ms)
+✔ later verification clears an exhausted internal verification event (38.144925ms)
+(node:281597) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///var/www/anhzorvena.com/build-asv-20261012/tests/payments.test.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /var/www/anhzorvena.com/build-asv-20261012/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ server owns prices, shipping and zero tax (1.619687ms)
+✔ reject unknown variants, duplicate lines, fractional/negative/large quantities (0.66792ms)
+✔ addresses return precise errors, not cart errors (1.700175ms)
+✔ signature authenticates exact bytes; reject altered body and malformed header (1.277819ms)
+✔ separate pending capture, settlement, fraud review and unknown states (0.799613ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1986.748867

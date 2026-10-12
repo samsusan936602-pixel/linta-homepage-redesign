@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Familjen_Grotesk, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
 import { ToastProvider } from "@/components/ui/Toast";
@@ -8,19 +8,20 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import CartDrawer from "@/components/cart/CartDrawer";
 
-const display = Familjen_Grotesk({
-  subsets: ["latin"],
+const display = localFont({
+  src: [{ path: "./fonts/familjen-regular.ttf", weight: "400", style: "normal" }, { path: "./fonts/familjen-bold.ttf", weight: "700", style: "normal" }],
   variable: "--font-display",
   display: "swap",
 });
 
-const body = Manrope({
-  subsets: ["latin"],
+const body = localFont({
+  src: [{ path: "./fonts/manrope-regular.ttf", weight: "400", style: "normal" }, { path: "./fonts/manrope-bold.ttf", weight: "700", style: "normal" }],
   variable: "--font-body",
   display: "swap",
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: `${siteConfig.name} — ${siteConfig.tagline}`,
     template: `%s | ${siteConfig.name}`,

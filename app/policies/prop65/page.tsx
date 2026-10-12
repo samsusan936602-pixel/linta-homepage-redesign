@@ -1,19 +1,19 @@
 export const metadata = {
-  title: "Proposition 65 Warning — LINTA",
+  title: "Proposition 65 Warning — ANH ZORVENA",
 };
 
 export default function Prop65Page() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>California Proposition 65 Warning</h1>
 
       <p>
-        LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
+        ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
         is committed to product safety and transparency. This page provides information about
         California&apos;s Proposition 65 as it relates to certain products sold on{" "}
-        <a href="https://www.linta.com">www.linta.com</a>.
+        <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>.
       </p>
 
       <h2>What Is Proposition 65?</h2>
@@ -27,9 +27,9 @@ export default function Prop65Page() {
         per year and currently contains over 900 chemicals.
       </p>
 
-      <h2>LINTA Product Warning</h2>
+      <h2>ANH ZORVENA Product Warning</h2>
       <p>
-        Some LINTA cleaning and garment care products may expose users to chemicals listed under
+        Some ANH ZORVENA cleaning and garment care products may expose users to chemicals listed under
         Proposition 65. Specifically:
       </p>
       <ul>
@@ -71,7 +71,7 @@ export default function Prop65Page() {
       <h2>Listed Chemicals</h2>
       <p>
         The following Proposition 65-listed chemicals may be present in trace amounts in certain
-        LINTA products:
+        ANH ZORVENA products:
       </p>
       <ul>
         <li><strong>Lead</strong> &mdash; found in electronic wiring and solder; known to cause birth defects and reproductive harm</li>
@@ -91,7 +91,7 @@ export default function Prop65Page() {
         Proposition 65 establishes &ldquo;safe harbor&rdquo; levels for listed chemicals: No
         Significant Risk Levels (NSRLs) for cancer-causing chemicals and Maximum Allowable Dose
         Levels (MADLs) for chemicals causing reproductive harm. Exposures below these levels do
-        not require a warning. However, because some LINTA products may contain chemicals above
+        not require a warning. However, because some ANH ZORVENA products may contain chemicals above
         these thresholds or because we have not conducted specific exposure assessments, we
         provide the warning out of an abundance of caution. Providing this warning does not mean
         that our products will cause harm; it simply fulfills our legal obligation under
@@ -100,7 +100,7 @@ export default function Prop65Page() {
 
       <h2>Product Safety Commitment</h2>
       <p>
-        All LINTA products comply with applicable federal safety standards, including those set
+        All ANH ZORVENA products comply with applicable federal safety standards, including those set
         by the Consumer Product Safety Commission (CPSC) and the Food and Drug Administration
         (FDA) where applicable. We work with our manufacturers to minimize the use of chemicals
         of concern and to meet or exceed all regulatory requirements. The Proposition 65 warning
@@ -113,7 +113,7 @@ export default function Prop65Page() {
         Proposition 65 warnings are required only for products shipped to California addresses.
         If you live outside of California, this warning does not apply to you under your
         state&apos;s laws. However, the information provided here may be useful regardless of
-        your location. All LINTA products meet federal safety standards regardless of where they
+        your location. All ANH ZORVENA products meet federal safety standards regardless of where they
         are shipped.
       </p>
 
@@ -133,11 +133,11 @@ export default function Prop65Page() {
         contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
       <p>
         For more information about Proposition 65, visit{" "}

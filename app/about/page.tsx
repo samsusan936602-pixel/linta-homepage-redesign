@@ -18,13 +18,13 @@ export default function AboutPage() {
       <RevealOnScroll delay={0.1}>
         <div className="prose-legal mb-8">
           <p>
-            LINTA started with a simple frustration: good clothes ruined by bad tools. Cheap lint removers that scratched fabric. Flimsy travel kits that fell apart after one trip. Folding boards that cracked under pressure.
+            ANH ZORVENA LLC offers laundry and garment care tools for everyday routines, from fabric shavers and lint removers to folding boards and travel laundry kits.
           </p>
           <p>
-            We test every product ourselves before listing it. If it does not make laundry day faster, easier, or more effective, it does not make the cut. That is the only standard that matters.
+            Browse the collection by task and review each product description to choose the tools that fit your routine. Contact our support team with product questions.
           </p>
           <p>
-            Based in Wilmington, Delaware, we serve customers across the United States. Our focus is narrow on purpose: laundry and garment care tools. Not clothing, not general home goods. Just the tools that keep your wardrobe in good shape.
+            With a mailing address in Sandy, Utah, we serve customers across the United States. Our focus is narrow on purpose: laundry and garment care tools. Not clothing, not general home goods. Just the tools that keep your wardrobe in good shape.
           </p>
         </div>
       </RevealOnScroll>
@@ -45,10 +45,10 @@ export default function AboutPage() {
             {siteConfig.legal.entityName}
           </h2>
           <p className="text-sm text-[var(--text-on-dark)]/70">
-            {siteConfig.address.line1}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}
+            {siteConfig.address.line1}, {siteConfig.address.line2}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}
           </p>
           <p className="text-sm text-[var(--text-on-dark)]/70 mt-1">
-            {siteConfig.email} | {siteConfig.phone}
+            {siteConfig.email}
           </p>
         </div>
       </RevealOnScroll>

@@ -109,13 +109,13 @@ export default function CartDrawer() {
                     <span className="text-xl font-bold">{formatPrice(subtotal)}</span>
                   </div>
                   <p className="text-xs text-[var(--text-secondary)]">Shipping and taxes calculated at checkout.</p>
-                  <Link
+                  <a
                     href="/checkout"
                     onClick={closeCart}
                     className="btn-brand block text-center py-3.5 rounded-full text-sm font-semibold"
                   >
                     Checkout
-                  </Link>
+                  </a>
                   <button
                     onClick={closeCart}
                     className="w-full text-center text-sm text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors py-1"

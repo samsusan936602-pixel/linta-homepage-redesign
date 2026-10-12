@@ -1,17 +1,17 @@
 export const metadata = {
-  title: "Accessibility Statement — LINTA",
+  title: "Accessibility Statement — ANH ZORVENA",
 };
 
 export default function AccessibilityPage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>Accessibility Statement</h1>
 
       <p>
-        LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
-        is committed to making our website, <a href="https://www.linta.com">www.linta.com</a>,
+        ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
+        is committed to making our website, <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>,
         accessible to all users, including those with disabilities. We believe that everyone
         should be able to shop with dignity, ease, and confidence. This Accessibility Statement
         describes our ongoing efforts to ensure digital accessibility.
@@ -107,14 +107,10 @@ export default function AccessibilityPage() {
         following alternative ways to shop and interact with us:
       </p>
       <ul>
-        <li>
-          <strong>Phone:</strong> Call us at +1 (800) 555-0142 to place an order, check order
-          status, or ask product questions. Our support team is available Monday through Friday,
-          9:00 AM to 5:00 PM Eastern Time.
-        </li>
+
         <li>
           <strong>Email:</strong> Contact us at{" "}
-          <a href="mailto:support@linta.com">support@linta.com</a> and we will assist you with
+          <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> and we will assist you with
           browsing, ordering, returns, or any other inquiry.
         </li>
         <li>
@@ -147,7 +143,7 @@ export default function AccessibilityPage() {
 
       <h2>Ongoing Efforts</h2>
       <p>
-        Accessibility is an ongoing priority for LINTA. We conduct regular accessibility audits,
+        Accessibility is an ongoing priority for ANH ZORVENA. We conduct regular accessibility audits,
         engage with users with disabilities for testing and feedback, and train our development
         team on accessible design and coding practices. We monitor changes to WCAG guidelines and
         applicable laws, including the Americans with Disabilities Act (ADA), and update our
@@ -181,11 +177,11 @@ export default function AccessibilityPage() {
         report an accessibility issue, please contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
     </div>
   );

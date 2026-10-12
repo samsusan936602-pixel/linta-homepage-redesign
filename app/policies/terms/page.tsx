@@ -1,22 +1,22 @@
 export const metadata = {
-  title: "Terms of Service — LINTA",
+  title: "Terms of Service — ANH ZORVENA",
 };
 
 export default function TermsOfServicePage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: October 8, 2026</em></p>
 
       <h1>Terms of Service</h1>
 
       <h2>1. Acceptance of Terms</h2>
       <p>
-        These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the LINTA
-        LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
-        website, <a href="https://www.linta.com">www.linta.com</a>, and all related services. By
+        These Terms of Service (&ldquo;Terms&rdquo;) govern your access to and use of the ANH ZORVENA
+        LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
+        website, <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>, and all related services. By
         accessing, browsing, or making a purchase on our website, you agree to be bound by these
         Terms. If you do not agree with any part of these Terms, you must not use our website or
-        services. These Terms constitute a legally binding agreement between you and LINTA.
+        services. These Terms constitute a legally binding agreement between you and ANH ZORVENA.
       </p>
 
       <h2>2. Eligibility</h2>
@@ -28,16 +28,8 @@ export default function TermsOfServicePage() {
         represent that you have the authority to bind that entity to these Terms.
       </p>
 
-      <h2>3. Account Registration</h2>
-      <p>
-        You may create an account to track orders, save preferences, and expedite checkout. When
-        creating an account, you must provide accurate, current, and complete information. You
-        are solely responsible for maintaining the confidentiality of your account credentials
-        and for all activities that occur under your account. You agree to notify us immediately
-        of any unauthorized use of your account. LINTA is not liable for any loss or damage
-        arising from your failure to protect your account credentials.
-      </p>
-
+      <h2>3. Local Accounts</h2>
+      <p>Registration creates a profile only in this browser. Name, email and a salted password verifier remain on your device. We do not receive or verify your credentials. This convenience feature does not authenticate online orders, sync across devices, or offer password recovery. Clearing site data deletes the profile.</p>
       <h2>4. Products and Inventory</h2>
       <p>
         We strive to display our products accurately on our website, including descriptions,
@@ -62,7 +54,7 @@ export default function TermsOfServicePage() {
       <h2>6. Orders and Acceptance</h2>
       <p>
         Placing an order on our website constitutes an offer to purchase, not a completed
-        contract. LINTA reserves the right to accept or decline any order at its sole discretion.
+        contract. ANH ZORVENA reserves the right to accept or decline any order at its sole discretion.
         An order is considered accepted only when we send a shipping confirmation email. We may
         contact you to verify order details before processing. If we are unable to fulfill an
         order due to stock unavailability, we will notify you and offer a replacement, backorder,
@@ -70,20 +62,13 @@ export default function TermsOfServicePage() {
       </p>
 
       <h2>7. Payment Methods</h2>
-      <p>
-        We accept major credit cards (Visa, Mastercard, American Express, Discover), PayPal, and
-        other payment methods displayed at checkout. You authorize us to charge the selected
-        payment method for the full amount of your order, including taxes and shipping. All
-        payment information is processed securely by our PCI-DSS compliant payment processors.
-        LINTA does not store full credit card numbers. For more information, see our{" "}
-        <a href="/policies/privacy">Privacy Policy</a>.
-      </p>
+      <p>We accept the card methods displayed in the secure payment form, in USD. Tax is $0.00 and shipping is shown before payment. By submitting payment you authorize the displayed total. Order confirmation depends on verified payment status. A payment under review is not a confirmed order. PayPal and Apple Pay are not currently enabled.</p>
 
       <h2>8. Shipping</h2>
       <p>
         Shipping methods, rates, and delivery timeframes are described in our{" "}
         <a href="/policies/shipping">Shipping Policy</a>. By placing an order, you agree to the
-        terms of our Shipping Policy. LINTA is not responsible for shipping delays caused by
+        terms of our Shipping Policy. ANH ZORVENA is not responsible for shipping delays caused by
         carriers or events beyond our control. Risk of loss passes to you upon delivery to the
         address provided at checkout.
       </p>
@@ -100,16 +85,16 @@ export default function TermsOfServicePage() {
       <h2>10. Intellectual Property</h2>
       <p>
         All content on our website, including text, graphics, logos, images, software, and
-        design, is the property of LINTA LLC or its licensors and is protected by U.S. and
+        design, is the property of ANH ZORVENA LLC or its licensors and is protected by U.S. and
         international copyright, trademark, and intellectual property laws. You may not
         reproduce, distribute, modify, or create derivative works from any content without our
-        prior written consent. The LINTA name, logo, and product names are trademarks of LINTA
+        prior written consent. The ANH ZORVENA name, logo, and product names are trademarks of ANH ZORVENA
         LLC. All other trademarks are the property of their respective owners.
       </p>
 
       <h2>11. User Content</h2>
       <p>
-        If you submit reviews, comments, or other content to our website, you grant LINTA a
+        If you submit reviews, comments, or other content to our website, you grant ANH ZORVENA a
         non-exclusive, royalty-free, perpetual, irrevocable, and worldwide license to use,
         reproduce, modify, publish, and distribute that content. You represent that you own or
         have the necessary rights to submit the content and that it does not violate the rights
@@ -134,7 +119,7 @@ export default function TermsOfServicePage() {
       <p>
         Our website may contain links to third-party websites, including social media profiles,
         payment processors, and shipping carriers. These links are provided for convenience only.
-        LINTA does not control, endorse, or assume responsibility for the content, privacy
+        ANH ZORVENA does not control, endorse, or assume responsibility for the content, privacy
         policies, or practices of third-party websites. You access third-party websites at your
         own risk and should review their terms and privacy policies.
       </p>
@@ -152,7 +137,7 @@ export default function TermsOfServicePage() {
 
       <h2>15. Limitation of Liability</h2>
       <p>
-        To the fullest extent permitted by law, LINTA, its officers, directors, employees, and
+        To the fullest extent permitted by law, ANH ZORVENA, its officers, directors, employees, and
         affiliates shall not be liable for any direct, indirect, incidental, consequential,
         special, or punitive damages arising from or related to your use of our website,
         products, or services. Our total liability for any claim shall not exceed the amount you
@@ -162,7 +147,7 @@ export default function TermsOfServicePage() {
 
       <h2>16. Indemnification</h2>
       <p>
-        You agree to indemnify, defend, and hold harmless LINTA LLC, its officers, directors,
+        You agree to indemnify, defend, and hold harmless ANH ZORVENA LLC, its officers, directors,
         employees, and affiliates from any claims, damages, losses, liabilities, costs, and
         expenses (including reasonable attorney&apos;s fees) arising from your use of our website,
         your violation of these Terms, your violation of any law or third-party rights, or any
@@ -173,7 +158,7 @@ export default function TermsOfServicePage() {
 
       <h2>17. Force Majeure</h2>
       <p>
-        LINTA shall not be liable for any failure or delay in performance caused by events beyond
+        ANH ZORVENA shall not be liable for any failure or delay in performance caused by events beyond
         our reasonable control, including but not limited to natural disasters, pandemics, acts
         of terrorism, war, civil unrest, government actions, labor disputes, power outages,
         internet or telecommunications failures, or shortages of materials. If a force majeure
@@ -181,42 +166,13 @@ export default function TermsOfServicePage() {
         service with a pro-rata refund.
       </p>
 
-      <h2>18. Dispute Resolution</h2>
-      <p>
-        Any dispute, claim, or controversy arising out of or relating to these Terms, our
-        website, or our products shall first be addressed through good-faith negotiation. You
-        agree to contact us at <a href="mailto:support@linta.com">support@linta.com</a> and
-        provide us with fourteen (14) days to resolve the issue before initiating formal proceedings.
-      </p>
-
-      <h2>19. Arbitration and JAMS</h2>
-      <p>
-        If the dispute cannot be resolved through negotiation, the dispute shall be resolved
-        through binding arbitration administered by JAMS (Judicial Arbitration and Mediation
-        Services) in accordance with its Streamlined Arbitration Rules and Procedures. The
-        arbitration shall be conducted in Wilmington, Delaware. The arbitrator&apos;s decision
-        shall be final and binding, and judgment may be entered on it in any court of competent
-        jurisdiction. The arbitrator shall have no authority to award punitive or exemplary
-        damages. Each party shall bear its own costs, and the arbitrator&apos;s fees shall be
-        shared equally unless otherwise determined by the arbitrator.
-      </p>
-
       <h2>20. Class Action Waiver</h2>
       <p>
-        You and LINTA agree that any arbitration or legal proceeding shall be conducted solely on
+        You and ANH ZORVENA agree that any arbitration or legal proceeding shall be conducted solely on
         an individual basis. There shall be no class action or consolidated arbitration. Neither
         party may bring a claim as a plaintiff or class member in any class action, consolidated
         action, or representative proceeding. This class action waiver shall survive termination
         of these Terms.
-      </p>
-
-      <h2>21. Governing Law and Jurisdiction</h2>
-      <p>
-        These Terms shall be governed by and construed in accordance with the laws of the State
-        of Delaware, without regard to its conflict of law provisions. Any legal action not
-        subject to arbitration shall be brought in the state or federal courts located in
-        Wilmington, Delaware. You hereby consent to the exclusive jurisdiction and venue of such
-        courts.
       </p>
 
       <h2>22. Changes to These Terms</h2>
@@ -248,9 +204,9 @@ export default function TermsOfServicePage() {
 
       <h2>25. Waiver</h2>
       <p>
-        The failure of LINTA to enforce any right or provision of these Terms shall not
+        The failure of ANH ZORVENA to enforce any right or provision of these Terms shall not
         constitute a waiver of such right or provision. No waiver shall be effective unless in
-        writing and signed by an authorized representative of LINTA. A waiver of any breach or
+        writing and signed by an authorized representative of ANH ZORVENA. A waiver of any breach or
         default shall not constitute a waiver of any subsequent breach or default.
       </p>
 
@@ -262,7 +218,7 @@ export default function TermsOfServicePage() {
         <a href="/policies/refund">Refund Policy</a>,{" "}
         <a href="/policies/warranty">Warranty Policy</a>, and{" "}
         <a href="/policies/cookie">Cookie Policy</a>, constitute the entire agreement between you
-        and LINTA with respect to your use of our website and services. These Terms supersede all
+        and ANH ZORVENA with respect to your use of our website and services. These Terms supersede all
         prior or contemporaneous communications, proposals, and agreements, whether oral or
         written.
       </p>
@@ -280,7 +236,7 @@ export default function TermsOfServicePage() {
       <h2>28. Assignment</h2>
       <p>
         You may not assign, transfer, or delegate these Terms or any of your rights or
-        obligations hereunder without our prior written consent. LINTA may assign these Terms, in
+        obligations hereunder without our prior written consent. ANH ZORVENA may assign these Terms, in
         whole or in part, without notice or consent, in connection with a merger, acquisition,
         reorganization, or sale of all or substantially all of our assets. Any attempted
         assignment in violation of this section shall be null and void.
@@ -291,11 +247,11 @@ export default function TermsOfServicePage() {
         If you have any questions about these Terms of Service, please contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
     </div>
   );

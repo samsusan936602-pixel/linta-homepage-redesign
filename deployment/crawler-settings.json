@@ -1,0 +1,15 @@
+{
+  "enable_js": false,
+  "fight_mode": false,
+  "ai_bots_protection": "disabled",
+  "content_bots_protection": "disabled",
+  "crawler_protection": "disabled",
+  "ai_training": "disabled",
+  "ai_search": "disabled",
+  "ai_user": "disabled",
+  "is_robots_txt_managed": false,
+  "bot_preference_sync_enabled": true,
+  "cf_robots_variant": "policy_only",
+  "ai_bots_migration_opt_out": true,
+  "using_latest_model": true
+}

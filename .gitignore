@@ -5,3 +5,13 @@ out
 .env*.local
 .DS_Store
 *.pem
+
+# Local build metadata and deployment credentials
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+local-access/

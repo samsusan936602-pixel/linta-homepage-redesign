@@ -19,13 +19,13 @@ const paymentMethods: Array<{ name: string; Icon: IconType }> = [
   { name: "Apple Pay", Icon: FaApplePay },
 ];
 
-export default function PaymentIcons() {
+export default function PaymentIcons({ cardsOnly = false }: { cardsOnly?: boolean }) {
   return (
     <div
       className="flex flex-wrap items-center justify-center gap-1.5"
-      aria-label="Accepted payment methods: Visa, Mastercard, American Express, Discover, PayPal, Apple Pay"
+      aria-label={cardsOnly ? "Card payments: Visa, Mastercard, American Express, Discover" : "Payment brands: Visa, Mastercard, American Express, Discover, PayPal, Apple Pay"}
     >
-      {paymentMethods.map(({ name, Icon }) => (
+      {paymentMethods.filter(({ name }) => !cardsOnly || !["PayPal", "Apple Pay"].includes(name)).map(({ name, Icon }) => (
         <span
           key={name}
           aria-label={name}

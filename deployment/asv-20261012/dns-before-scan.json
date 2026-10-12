@@ -1,0 +1,62 @@
+{
+  "records": [],
+  "mx": [
+    {
+      "id": "f04d59d36c2f131d2bb8da3046020411",
+      "name": "anhzorvena.com",
+      "type": "MX",
+      "content": "route3.mx.cloudflare.net",
+      "priority": 35,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-21T09:58:32.2209Z",
+      "modified_on": "2026-09-21T09:58:32.2209Z"
+    },
+    {
+      "id": "5defd1276e61ffac7b5e9447a423a39d",
+      "name": "anhzorvena.com",
+      "type": "MX",
+      "content": "route2.mx.cloudflare.net",
+      "priority": 66,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-21T09:58:32.214205Z",
+      "modified_on": "2026-09-21T09:58:32.214205Z"
+    },
+    {
+      "id": "44bbffd10ae1dd1593ba0c4c99f26d19",
+      "name": "anhzorvena.com",
+      "type": "MX",
+      "content": "route1.mx.cloudflare.net",
+      "priority": 15,
+      "proxiable": false,
+      "proxied": false,
+      "ttl": 1,
+      "settings": {},
+      "meta": {
+        "email_routing": true,
+        "read_only": true
+      },
+      "comment": null,
+      "tags": [],
+      "created_on": "2026-09-21T09:58:32.207099Z",
+      "modified_on": "2026-09-21T09:58:32.207099Z"
+    }
+  ]
+}

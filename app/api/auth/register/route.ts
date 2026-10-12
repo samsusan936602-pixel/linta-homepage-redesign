@@ -1,9 +1,2 @@
-import { NextRequest, NextResponse } from "next/server";
-
-// POST /api/auth/register — Register endpoint (backend interface ready)
-export async function POST(request: NextRequest) {
-  await request.json();
-  // Backend interface: accepts { name, email, password }
-  // Returns { success, token, user }
-  return NextResponse.json({ success: false, message: "Auth API ready for backend integration" });
-}
+import { NextResponse } from "next/server";
+export async function POST() { return NextResponse.json({ success: false, message: "This service is not enabled. No data has been saved and no payment has been taken." }, { status: 503 }); }

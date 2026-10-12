@@ -3,6 +3,8 @@
 import { create } from "zustand";
 import { persist, createJSONStorage } from "zustand/middleware";
 import type { CartItem } from "./types";
+import { allProducts } from "./data/products";
+import { refreshCartPrices } from "./cart-pricing";
 
 interface CartState {
   items: CartItem[];
@@ -32,7 +34,7 @@ export const useCartStore = create<CartState>()(
             return {
               items: state.items.map((i) =>
                 i.productId === item.productId && i.variantId === item.variantId
-                  ? { ...i, quantity: i.quantity + item.quantity }
+                  ? { ...i, price: item.price, quantity: i.quantity + item.quantity }
                   : i
               ),
               isOpen: true,
@@ -63,9 +65,18 @@ export const useCartStore = create<CartState>()(
         get().items.reduce((sum, i) => sum + i.price * i.quantity, 0),
     }),
     {
-      name: "linta-cart",
+      name: "anhzorvena-cart-v1",
       storage: createJSONStorage(() => localStorage),
       partialize: (state) => ({ items: state.items }),
+      merge: (persisted, current) => {
+        const saved = (persisted as { items?: CartItem[] } | undefined)?.items;
+        return {
+          ...current,
+          items: Array.isArray(saved)
+            ? refreshCartPrices(saved.filter((item) => item && typeof item.productId === "string"), allProducts)
+            : current.items,
+        };
+      },
     }
   )
 );

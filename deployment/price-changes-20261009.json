@@ -1,0 +1,223 @@
+{
+  "date": "2026-10-09",
+  "currency": "USD",
+  "productCount": 69,
+  "changedProducts": [
+    {
+      "id": "p-11",
+      "title": "VASSON Fabric Shaver, Electric Lint Remover Rechargeable, Lint Shaver, Sweater Shavers to Remove Pilling, Sweater Defuzzer, Depillers for Clothes, Furniture (Dark Grey)",
+      "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
+      "oldPrice": 23.99,
+      "newPrice": 72.99,
+      "variants": [
+        {
+          "id": "v-11-1",
+          "title": "Standard",
+          "oldPrice": 23.99,
+          "newPrice": 72.99
+        },
+        {
+          "id": "v-11-2",
+          "title": "Premium",
+          "oldPrice": 35.98,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-11-3",
+          "title": "Refill Pack",
+          "oldPrice": 14.39,
+          "newPrice": 14.39
+        }
+      ]
+    },
+    {
+      "id": "p-14",
+      "title": "VASSON Fabric Shaver, Electric Lint Remover Rechargeable, Lint Shaver, Sweater Shavers to Remove Pilling, Sweater Defuzzer, Depillers for Clothes, Furniture (Ivory White)",
+      "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-2",
+      "oldPrice": 23.99,
+      "newPrice": 72.99,
+      "variants": [
+        {
+          "id": "v-14-1",
+          "title": "Standard",
+          "oldPrice": 23.99,
+          "newPrice": 72.99
+        },
+        {
+          "id": "v-14-2",
+          "title": "Premium",
+          "oldPrice": 35.98,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-14-3",
+          "title": "Refill Pack",
+          "oldPrice": 14.39,
+          "newPrice": 14.39
+        }
+      ]
+    },
+    {
+      "id": "p-15",
+      "title": "VASSON 2023 Upgraded Fabric Shaver, Rechargeable Lint Remover, Sweater Shavers to Remove Pilling, Electric Lint Shaver, Sweater Defuzzer, Pilling Remover for Clothes and Furniture",
+      "slug": "vasson-2023-upgraded-fabric-shaver-rechargeable-lint-remover",
+      "oldPrice": 33.99,
+      "newPrice": 74.99,
+      "variants": [
+        {
+          "id": "v-15-1",
+          "title": "Standard",
+          "oldPrice": 33.99,
+          "newPrice": 74.99
+        },
+        {
+          "id": "v-15-2",
+          "title": "Premium",
+          "oldPrice": 50.98,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-15-3",
+          "title": "Refill Pack",
+          "oldPrice": 20.39,
+          "newPrice": 20.39
+        }
+      ]
+    },
+    {
+      "id": "p-17",
+      "title": "VASSON Fabric Shaver, Electric Lint Remover, Rechargeable Lint Shaver, Sweater Shavers to Remove Pilling, Large Fuzz Remover for Clothes Couch Furniture",
+      "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-3",
+      "oldPrice": 35.99,
+      "newPrice": 76.99,
+      "variants": [
+        {
+          "id": "v-17-1",
+          "title": "Standard",
+          "oldPrice": 35.99,
+          "newPrice": 76.99
+        },
+        {
+          "id": "v-17-2",
+          "title": "Premium",
+          "oldPrice": 53.98,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-17-3",
+          "title": "Refill Pack",
+          "oldPrice": 21.59,
+          "newPrice": 21.59
+        }
+      ]
+    },
+    {
+      "id": "p-24",
+      "title": "Repel Bundle",
+      "slug": "repel-bundle",
+      "oldPrice": 33,
+      "newPrice": 74.99,
+      "variants": [
+        {
+          "id": "v-24-1",
+          "title": "Standard Kit",
+          "oldPrice": 33,
+          "newPrice": 74.99
+        },
+        {
+          "id": "v-24-2",
+          "title": "Premium Kit",
+          "oldPrice": 52.8,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-24-3",
+          "title": "Refill Bottle",
+          "oldPrice": 16.5,
+          "newPrice": 16.5
+        }
+      ]
+    },
+    {
+      "id": "p-29",
+      "title": "\"Shoes Off\" Welcome Mat",
+      "slug": "shoes-off-welcome-mat",
+      "oldPrice": 65,
+      "newPrice": 74.99,
+      "variants": [
+        {
+          "id": "v-29-1",
+          "title": "Standard Kit",
+          "oldPrice": 65,
+          "newPrice": 74.99
+        },
+        {
+          "id": "v-29-2",
+          "title": "Premium Kit",
+          "oldPrice": 104,
+          "newPrice": 104
+        },
+        {
+          "id": "v-29-3",
+          "title": "Refill Bottle",
+          "oldPrice": 32.5,
+          "newPrice": 32.5
+        }
+      ]
+    },
+    {
+      "id": "p-36",
+      "title": "Care Kit",
+      "slug": "care-kit",
+      "oldPrice": 35,
+      "newPrice": 76.99,
+      "variants": [
+        {
+          "id": "v-36-1",
+          "title": "Standard Kit",
+          "oldPrice": 35,
+          "newPrice": 76.99
+        },
+        {
+          "id": "v-36-2",
+          "title": "Premium Kit",
+          "oldPrice": 56,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-36-3",
+          "title": "Refill Bottle",
+          "oldPrice": 17.5,
+          "newPrice": 17.5
+        }
+      ]
+    },
+    {
+      "id": "p-44",
+      "title": "Special Edition Bundle - 4 FurZappers / 4 LintZappers",
+      "slug": "special-edition-bundle-4-furzappers-4-lintzappers",
+      "oldPrice": 49.99,
+      "newPrice": 79.99,
+      "variants": [
+        {
+          "id": "v-44-1",
+          "title": "Single Pack",
+          "oldPrice": 49.99,
+          "newPrice": 79.99
+        },
+        {
+          "id": "v-44-2",
+          "title": "Double Pack",
+          "oldPrice": 89.98,
+          "newPrice": 89.98
+        },
+        {
+          "id": "v-44-3",
+          "title": "With Refills",
+          "oldPrice": 109.98,
+          "newPrice": 109.98
+        }
+      ]
+    }
+  ]
+}

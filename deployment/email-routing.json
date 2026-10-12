@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Support to Gmail",
+    "enabled": true,
+    "matchers": [
+      {
+        "type": "literal",
+        "field": "to",
+        "value": "support@anhzorvena.com"
+      }
+    ],
+    "actions": [
+      {
+        "type": "forward",
+        "value": [
+          "grannynita1934@gmail.com"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "",
+    "enabled": false,
+    "matchers": [
+      {
+        "type": "all"
+      }
+    ],
+    "actions": [
+      {
+        "type": "drop"
+      }
+    ]
+  }
+]

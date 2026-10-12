@@ -17,7 +17,7 @@ import { allProducts, productCategories } from "@/lib/data/products";
 const reassuranceItems = [
   { icon: Truck, title: "Shipping on $35+", detail: "Free U.S. shipping on qualifying orders" },
   { icon: RotateCcw, title: "7-day returns", detail: "A straightforward return window" },
-  { icon: LockKeyhole, title: "Secure checkout", detail: "Payments are processed securely" },
+  { icon: LockKeyhole, title: "Shop at your pace", detail: "Save your cart on this device" },
 ];
 
 const featuredProducts = allProducts.slice(0, 4);
@@ -35,7 +35,7 @@ export default function HomePage() {
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
               <p className="mb-7 text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">
-                LINTA · laundry & garment care
+                ANH ZORVENA · laundry & garment care
               </p>
               <h1 className="max-w-xl text-5xl font-semibold leading-[0.94] tracking-[-0.055em] sm:text-6xl lg:text-7xl xl:text-8xl">
                 The Care<br />Ritual
@@ -55,7 +55,7 @@ export default function HomePage() {
           <div className="care-hero-frame min-h-[440px] lg:min-h-0">
             <Image
               src="/images/linta-care-ritual-hero.png"
-              alt="Folded knitwear in the LINTA care ritual campaign"
+              alt="Folded knitwear in the ANH ZORVENA care ritual campaign"
               fill
               priority
               sizes="(min-width: 1024px) 52vw, 100vw"
@@ -168,7 +168,7 @@ export default function HomePage() {
                 The right tool makes it easier to care for the pieces you already reach for. Explore the collection by task, material, or routine.
               </p>
               <Link href="/about" className="care-link mt-8 inline-flex text-sm font-semibold">
-                About LINTA <ArrowRight className="h-4 w-4" />
+                About ANH ZORVENA <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </RevealOnScroll>
@@ -177,22 +177,12 @@ export default function HomePage() {
 
       <section className="bg-[var(--bg-dark)] px-4 py-20 text-center text-[var(--text-on-dark)] sm:px-6 sm:py-24">
         <RevealOnScroll>
-          <p className="mx-auto max-w-2xl text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">LINTA notes</p>
+          <p className="mx-auto max-w-2xl text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">ANH ZORVENA notes</p>
           <h2 className="mx-auto mt-4 max-w-2xl text-4xl font-semibold tracking-[-0.045em] sm:text-5xl">Care is a practice.</h2>
           <p className="mx-auto mt-5 max-w-xl text-base leading-7 text-[var(--text-on-dark)]/70">
-            Get thoughtful care tips and new arrivals in your inbox. No spam — we respect your inbox.
+            Questions about a product or your care routine? Our support team is here to help.
           </p>
-          <form className="mx-auto mt-8 flex max-w-lg flex-col gap-2 sm:flex-row" onSubmit={(event) => event.preventDefault()}>
-            <input
-              type="email"
-              required
-              placeholder="Email address"
-              className="min-w-0 flex-1 border border-white/25 bg-white px-4 py-3.5 text-sm text-[var(--text)] outline-none transition-colors placeholder:text-[var(--text-secondary)] focus:border-[var(--accent)]"
-            />
-            <button type="submit" className="bg-[var(--accent)] px-6 py-3.5 text-sm font-bold text-[var(--bg-dark)] transition-transform hover:-translate-y-0.5">
-              Subscribe
-            </button>
-          </form>
+          <Link href="/contact" className="mt-8 inline-flex bg-[var(--accent)] px-6 py-3.5 text-sm font-bold text-[var(--bg-dark)]">Contact our team</Link>
         </RevealOnScroll>
       </section>
     </>

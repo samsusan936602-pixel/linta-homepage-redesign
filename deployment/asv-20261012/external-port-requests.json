@@ -1,0 +1,42 @@
+[
+  {
+    "port": 22,
+    "error": "HTTPError"
+  },
+  {
+    "port": 80,
+    "error": "HTTPError"
+  },
+  {
+    "port": 443,
+    "error": "HTTPError"
+  },
+  {
+    "port": 3000,
+    "error": "HTTPError"
+  },
+  {
+    "port": 3232,
+    "error": "HTTPError"
+  },
+  {
+    "port": 3389,
+    "error": "HTTPError"
+  },
+  {
+    "port": 3306,
+    "error": "HTTPError"
+  },
+  {
+    "port": 5432,
+    "error": "HTTPError"
+  },
+  {
+    "port": 6379,
+    "error": "HTTPError"
+  },
+  {
+    "port": 9090,
+    "error": "HTTPError"
+  }
+]

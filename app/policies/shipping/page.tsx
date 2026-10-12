@@ -1,18 +1,18 @@
 export const metadata = {
-  title: "Shipping Policy — LINTA",
+  title: "Shipping Policy — ANH ZORVENA",
 };
 
 export default function ShippingPolicyPage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>Shipping Policy</h1>
 
       <p>
-        This Shipping Policy explains how LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo;
+        This Shipping Policy explains how ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo;
         &ldquo;us,&rdquo; or &ldquo;our&rdquo;) processes, ships, and delivers orders placed
-        on our website, <a href="https://www.linta.com">www.linta.com</a>. By placing an order
+        on our website, <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>. By placing an order
         with us, you agree to the terms outlined below. For more information about returns,
         please see our <a href="/policies/returns">Returns Policy</a> and{" "}
         <a href="/policies/refund">Refund Policy</a>.
@@ -37,7 +37,7 @@ export default function ShippingPolicyPage() {
 
       <h2>3. PO Box Deliveries</h2>
       <p>
-        LINTA ships to PO Boxes via USPS Priority Mail. Some larger or heavier items may not be
+        ANH ZORVENA ships to PO Boxes via USPS Priority Mail. Some larger or heavier items may not be
         eligible for PO Box delivery due to carrier size restrictions. If your order contains
         such items and a PO Box is provided as the shipping address, we will contact you to
         provide an alternative physical address. Please ensure your PO Box can accept packages
@@ -81,11 +81,11 @@ export default function ShippingPolicyPage() {
 
       <h2>7. Shipping Delays Disclaimer</h2>
       <p>
-        While we strive to deliver your orders within the estimated timeframes, LINTA is not
+        While we strive to deliver your orders within the estimated timeframes, ANH ZORVENA is not
         responsible for shipping delays caused by carriers, weather conditions, natural
         disasters, customs processing, federal holidays, pandemics, or other events beyond our
         control. If your shipment is significantly delayed, please contact us at{" "}
-        <a href="mailto:support@linta.com">support@linta.com</a> and we will work with the
+        <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> and we will work with the
         carrier to investigate. Shipping delays do not constitute grounds for order cancellation
         or a refund of shipping charges once the order has been dispatched.
       </p>
@@ -94,10 +94,9 @@ export default function ShippingPolicyPage() {
       <p>
         Once your order has shipped, you will receive a shipping confirmation email containing a
         tracking number and a link to track your package. Tracking information may take up to 24
-        hours to become active after you receive the confirmation email. You can also track your
-        order by logging into your LINTA account and visiting the Order History page. If you do
+        hours to become active after you receive the confirmation email. Local profiles do not provide online order tracking. If you do
         not receive a tracking number within 5 business days of placing your order, please
-        contact us at <a href="mailto:support@linta.com">support@linta.com</a>.
+        contact us at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a>.
       </p>
 
       <h2>9. Lost or Stolen Packages</h2>
@@ -105,8 +104,8 @@ export default function ShippingPolicyPage() {
         If your tracking shows delivered but you have not received your package, please allow 2
         additional business days for the carrier to complete delivery. If the package still has
         not arrived, contact us within 7 days of the tracking update at{" "}
-        <a href="mailto:support@linta.com">support@linta.com</a>. We will file a claim with the
-        carrier and, where applicable, send a replacement or issue a refund. LINTA is not
+        <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a>. We will file a claim with the
+        carrier and, where applicable, send a replacement or issue a refund. ANH ZORVENA is not
         responsible for packages stolen after confirmed delivery to the address provided at
         checkout. We recommend using a secure delivery location.
       </p>
@@ -124,7 +123,7 @@ export default function ShippingPolicyPage() {
       <h2>11. Changes to Shipping Address or Order</h2>
       <p>
         If you need to change your shipping address or modify your order, please contact us at{" "}
-        <a href="mailto:support@linta.com">support@linta.com</a> within 12 hours of placing your
+        <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> within 12 hours of placing your
         order. We will do our best to accommodate your request, but we cannot guarantee changes
         once an order has entered the processing stage. If the order has already shipped, we are
         unable to make any changes to the shipping address or contents.
@@ -137,11 +136,11 @@ export default function ShippingPolicyPage() {
         If you have any questions about our Shipping Policy, please contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
     </div>
   );

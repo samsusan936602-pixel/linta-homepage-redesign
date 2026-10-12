@@ -1,0 +1,90 @@
+[
+  {
+    "type": "A",
+    "name": "anhzorvena.com",
+    "content": "47.253.4.131",
+    "priority": null,
+    "proxied": true,
+    "ttl": 1
+  },
+  {
+    "type": "CNAME",
+    "name": "brevo1._domainkey.anhzorvena.com",
+    "content": "b1.anhzorvena-com.dkim.brevo.com",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "CNAME",
+    "name": "brevo2._domainkey.anhzorvena.com",
+    "content": "b2.anhzorvena-com.dkim.brevo.com",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "CNAME",
+    "name": "www.anhzorvena.com",
+    "content": "anhzorvena.com",
+    "priority": null,
+    "proxied": true,
+    "ttl": 1
+  },
+  {
+    "type": "MX",
+    "name": "anhzorvena.com",
+    "content": "route3.mx.cloudflare.net",
+    "priority": 35,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "MX",
+    "name": "anhzorvena.com",
+    "content": "route2.mx.cloudflare.net",
+    "priority": 66,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "MX",
+    "name": "anhzorvena.com",
+    "content": "route1.mx.cloudflare.net",
+    "priority": 15,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "TXT",
+    "name": "anhzorvena.com",
+    "content": "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "TXT",
+    "name": "anhzorvena.com",
+    "content": "brevo-code:5cfadc4b8d1c143b1f6c813e426710f3",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "TXT",
+    "name": "cf2024-1._domainkey.anhzorvena.com",
+    "content": "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k\" \"m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\"",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  },
+  {
+    "type": "TXT",
+    "name": "_dmarc.anhzorvena.com",
+    "content": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+    "priority": null,
+    "proxied": false,
+    "ttl": 1
+  }
+]

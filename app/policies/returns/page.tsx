@@ -1,19 +1,19 @@
 export const metadata = {
-  title: "Returns Policy — LINTA",
+  title: "Returns Policy — ANH ZORVENA",
 };
 
 export default function ReturnsPolicyPage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>Returns Policy</h1>
 
       <p>
-        At LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
+        At ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
         &ldquo;our&rdquo;), we want you to be satisfied with your purchase. This Returns Policy
         explains the conditions and process for returning products purchased on{" "}
-        <a href="https://www.linta.com">www.linta.com</a>. For information about refunds, please
+        <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>. For information about refunds, please
         see our <a href="/policies/refund">Refund Policy</a>. For shipping details, see our{" "}
         <a href="/policies/shipping">Shipping Policy</a>.
       </p>
@@ -24,7 +24,7 @@ export default function ReturnsPolicyPage() {
         window is strictly 7 calendar days&mdash;requests submitted after this period will not be
         accepted. The delivery date is determined by the tracking information from the carrier.
         If you believe there are extenuating circumstances, please contact us at{" "}
-        <a href="mailto:support@linta.com">support@linta.com</a> and we will review your case.
+        <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> and we will review your case.
       </p>
 
       <h2>2. Return Eligibility</h2>
@@ -57,7 +57,7 @@ export default function ReturnsPolicyPage() {
       <p>To initiate a return, follow these steps:</p>
       <ol>
         <li>
-          Email us at <a href="mailto:support@linta.com">support@linta.com</a> with your order
+          Email us at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> with your order
           number and the reason for the return within 7 days of delivery.
         </li>
         <li>
@@ -80,7 +80,7 @@ export default function ReturnsPolicyPage() {
 
       <h2>5. Return Shipping Labels</h2>
       <p>
-        For defective or incorrect items, LINTA will provide a prepaid return shipping label at
+        For defective or incorrect items, ANH ZORVENA will provide a prepaid return shipping label at
         no cost to you. For returns due to change of mind or other non-defect reasons, the cost
         of return shipping is the customer&apos;s responsibility. We recommend using a trackable
         shipping method, as we are not responsible for packages lost in transit during return.
@@ -118,7 +118,7 @@ export default function ReturnsPolicyPage() {
       <h2>8. Shipping Insurance for Returns</h2>
       <p>
         We recommend purchasing shipping insurance for all return packages, especially for items
-        valued over $100. LINTA is not responsible for items lost, damaged, or stolen during
+        valued over $100. ANH ZORVENA is not responsible for items lost, damaged, or stolen during
         return transit. If you use our prepaid label for defective returns, insurance is included
         up to $100. For items over $100, you are responsible for purchasing additional insurance
         to cover the full value of the item.
@@ -127,7 +127,7 @@ export default function ReturnsPolicyPage() {
       <h2>9. Damaged or Defective Items</h2>
       <p>
         If you receive a damaged or defective item, please contact us within 48 hours of
-        delivery at <a href="mailto:support@linta.com">support@linta.com</a> with your order
+        delivery at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> with your order
         number and photos of the damage. We will arrange for a replacement or refund at no
         additional cost to you. Damaged or defective items are exempt from restocking fees. If
         the item is covered under our warranty, please see our{" "}
@@ -156,11 +156,11 @@ export default function ReturnsPolicyPage() {
         If you have any questions about our Returns Policy, please contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
     </div>
   );

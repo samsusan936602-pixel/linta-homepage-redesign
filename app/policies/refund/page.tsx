@@ -1,18 +1,18 @@
 export const metadata = {
-  title: "Refund Policy — LINTA",
+  title: "Refund Policy — ANH ZORVENA",
 };
 
 export default function RefundPolicyPage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>Refund Policy</h1>
 
       <p>
-        This Refund Policy explains how LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo;
+        This Refund Policy explains how ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo;
         &ldquo;us,&rdquo; or &ldquo;our&rdquo;) handles refunds for purchases made on{" "}
-        <a href="https://www.linta.com">www.linta.com</a>. For information on how to return an
+        <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>. For information on how to return an
         item, please see our <a href="/policies/returns">Returns Policy</a>. For shipping
         details, see our <a href="/policies/shipping">Shipping Policy</a>.
       </p>
@@ -74,7 +74,7 @@ export default function RefundPolicyPage() {
       <h2>4. Order Cancellation</h2>
       <p>
         You may cancel your order free of charge if it has not yet been processed or shipped. To
-        cancel, contact us at <a href="mailto:support@linta.com">support@linta.com</a> within 12
+        cancel, contact us at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> within 12
         hours of placing your order. If the order has already been processed or shipped, it
         cannot be cancelled and you will need to follow the standard return process outlined in
         our <a href="/policies/returns">Returns Policy</a>. The 7-day return window applies to
@@ -151,7 +151,7 @@ export default function RefundPolicyPage() {
         <li>Contact your bank or credit card company&mdash;processing times vary by institution.</li>
         <li>
           If you have done both of the above and still have not received your refund, contact us
-          at <a href="mailto:support@linta.com">support@linta.com</a> with your order number and
+          at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> with your order number and
           refund confirmation number.
         </li>
       </ol>
@@ -166,11 +166,11 @@ export default function RefundPolicyPage() {
         contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
       <p>
         Our customer support team is available Monday through Friday, 9:00 AM to 5:00 PM Eastern

@@ -11,8 +11,8 @@ const faqs = [
   { q: "Do you ship internationally?", a: "Currently, we only ship within the United States, including APO/FPO addresses. International shipping is not available at this time." },
   { q: "How do I track my order?", a: "Once your order ships, you will receive a tracking number via email. You can use this number to track your package on the carrier's website." },
   { q: "Are your products covered by warranty?", a: `Yes, all products come with a ${siteConfig.legal.warrantyYears}-year limited warranty covering manufacturing defects. See our Warranty Policy for details.` },
-  { q: "Do I need an account to place an order?", a: "No, you can check out as a guest. Creating an account is optional and allows you to track orders and save preferences." },
-  { q: "What payment methods do you accept?", a: "We accept Visa, Mastercard, American Express, Discover, PayPal, and Apple Pay." },
+  { q: "Do I need an account to place an order?", a: "You can check out as a guest or use your local profile. Registration is not required. Orders are saved on our server; local profiles remain on this device." },
+  { q: "What payment methods do you accept?", a: "We accept Visa, Mastercard, American Express and Discover in USD. PayPal and Apple Pay are display-only and are not enabled." },
 ];
 
 function FAQItem({ q, a }: { q: string; a: string }) {
@@ -40,7 +40,7 @@ export default function FAQPage() {
         Frequently Asked Questions
       </h1>
       <p className="text-[var(--text-secondary)] mb-8">
-        Quick answers to common questions about LINTA.
+        Quick answers to common questions about ANH ZORVENA.
       </p>
 
       <div className="bg-[var(--surface)] border border-[var(--border)] rounded-xl px-6">

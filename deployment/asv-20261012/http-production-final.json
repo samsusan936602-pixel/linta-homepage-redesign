@@ -1,0 +1,107 @@
+[
+  {
+    "host": "anhzorvena.com",
+    "path": "/",
+    "status": 200,
+    "body_bytes": 66658,
+    "powered_by_present": false,
+    "csp_present": false
+  },
+  {
+    "host": "anhzorvena.com",
+    "path": "/product/repel-bundle",
+    "status": 200,
+    "body_bytes": 48957,
+    "powered_by_present": false,
+    "csp_present": false
+  },
+  {
+    "host": "anhzorvena.com",
+    "path": "/checkout",
+    "status": 200,
+    "body_bytes": 36035,
+    "powered_by_present": false,
+    "csp_present": true
+  },
+  {
+    "host": "anhzorvena.com",
+    "path": "/api/payments/config",
+    "status": 200,
+    "enabled": true
+  },
+  {
+    "host": "anhzorvena.com",
+    "check": "same-origin",
+    "status": 404
+  },
+  {
+    "host": "anhzorvena.com",
+    "check": "untrusted-origin",
+    "status": 403
+  },
+  {
+    "host": "anhzorvena.com",
+    "check": "unsigned-webhook",
+    "status": 401
+  },
+  {
+    "host": "anhzorvena.com",
+    "check": "private-reconcile",
+    "status": 404
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "path": "/",
+    "status": 200,
+    "body_bytes": 66658,
+    "powered_by_present": false,
+    "csp_present": false
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "path": "/product/repel-bundle",
+    "status": 200,
+    "body_bytes": 48957,
+    "powered_by_present": false,
+    "csp_present": false
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "path": "/checkout",
+    "status": 200,
+    "body_bytes": 36035,
+    "powered_by_present": false,
+    "csp_present": true
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "path": "/api/payments/config",
+    "status": 200,
+    "enabled": true
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "check": "same-origin",
+    "status": 404
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "check": "untrusted-origin",
+    "status": 403
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "check": "unsigned-webhook",
+    "status": 401
+  },
+  {
+    "host": "scan.anhzorvena.com",
+    "check": "private-reconcile",
+    "status": 404
+  },
+  {
+    "host": "www.anhzorvena.com",
+    "status": 301,
+    "redirect": "https://anhzorvena.com/product/repel-bundle"
+  }
+]

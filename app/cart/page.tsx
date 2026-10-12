@@ -84,9 +84,9 @@ export default function CartPage() {
                 <span className="text-xl font-bold">{formatPrice(subtotal >= 35 ? subtotal : subtotal + 4.99)}</span>
               </div>
             </div>
-            <Link href="/checkout" className="btn-brand block text-center py-3.5 rounded-full text-sm font-semibold">
+            <a href="/checkout" className="btn-brand block text-center py-3.5 rounded-full text-sm font-semibold">
               Checkout
-            </Link>
+            </a>
             <Link href="/shop" className="block text-center text-sm text-[var(--text-secondary)] hover:text-[var(--text)] transition-colors py-2 mt-2">
               Continue Shopping
             </Link>

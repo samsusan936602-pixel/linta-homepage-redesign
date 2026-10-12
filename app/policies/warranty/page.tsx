@@ -1,18 +1,18 @@
 export const metadata = {
-  title: "Warranty Policy — LINTA",
+  title: "Warranty Policy — ANH ZORVENA",
 };
 
 export default function WarrantyPolicyPage() {
   return (
     <div className="policy-page prose-legal">
-      <p><em>Last updated: August 2026</em></p>
+      <p><em>Last updated: September 21, 2026</em></p>
 
       <h1>Warranty Policy</h1>
 
       <p>
-        LINTA LLC (&ldquo;LINTA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
-        provides a 1-year limited warranty on all LINTA-branded garment care tools and devices
-        sold through <a href="https://www.linta.com">www.linta.com</a>. This warranty is in
+        ANH ZORVENA LLC (&ldquo;ANH ZORVENA,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;)
+        provides a 1-year limited warranty on all ANH ZORVENA-branded garment care tools and devices
+        sold through <a href="https://www.anhzorvena.com">www.anhzorvena.com</a>. This warranty is in
         addition to any rights you may have under consumer protection laws. For information about
         returns, please see our <a href="/policies/returns">Returns Policy</a>. For refund
         information, see our <a href="/policies/refund">Refund Policy</a>.
@@ -20,7 +20,7 @@ export default function WarrantyPolicyPage() {
 
       <h2>1. Warranty Coverage</h2>
       <p>
-        LINTA warrants that its branded products will be free from defects in materials and
+        ANH ZORVENA warrants that its branded products will be free from defects in materials and
         workmanship for a period of one (1) year from the original date of purchase. This warranty
         covers:
       </p>
@@ -29,10 +29,10 @@ export default function WarrantyPolicyPage() {
         <li>Rechargeable lint removers and electric hair removers</li>
         <li>Portable washing devices and electric shoe cleaners</li>
         <li>Motorized shoe cleaning kits with electronic components</li>
-        <li>Any other LINTA-branded electronic or mechanical product</li>
+        <li>Any other ANH ZORVENA-branded electronic or mechanical product</li>
       </ul>
       <p>
-        During the warranty period, LINTA will, at its option, repair or replace the defective
+        During the warranty period, ANH ZORVENA will, at its option, repair or replace the defective
         product at no charge to the customer. If the product is no longer available, we may
         substitute a comparable product of equal or greater value.
       </p>
@@ -48,7 +48,7 @@ export default function WarrantyPolicyPage() {
         <li>Unauthorized modification, alteration, or repair</li>
         <li>Accidents, fire, flood, or other natural disasters</li>
         <li>Damage during shipping (see our <a href="/policies/shipping">Shipping Policy</a>)</li>
-        <li>Damage from use with hard water, minerals, or descaling agents not recommended by LINTA</li>
+        <li>Damage from use with hard water, minerals, or descaling agents not recommended by ANH ZORVENA</li>
         <li>Cosmetic damage, including scratches, dents, and discoloration</li>
         <li>Battery degradation due to normal use (except for manufacturing defects)</li>
         <li>Products purchased from unauthorized resellers or third-party marketplaces</li>
@@ -64,7 +64,7 @@ export default function WarrantyPolicyPage() {
       <p>To file a warranty claim, follow these steps:</p>
       <ol>
         <li>
-          Contact us at <a href="mailto:support@linta.com">support@linta.com</a> within the
+          Contact us at <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a> within the
           warranty period with the subject line &ldquo;Warranty Claim.&rdquo;
         </li>
         <li>
@@ -93,7 +93,7 @@ export default function WarrantyPolicyPage() {
 
       <h2>4. Remedies and Limitations</h2>
       <p>
-        LINTA&apos;s sole obligation under this warranty is, at our option, to repair or replace
+        ANH ZORVENA&apos;s sole obligation under this warranty is, at our option, to repair or replace
         the defective product, or issue a refund of the purchase price. The following limitations
         apply:
       </p>
@@ -118,8 +118,8 @@ export default function WarrantyPolicyPage() {
       </ul>
       <p>
         This warranty is non-transferable and applies only to the original purchaser. Proof of
-        purchase from <a href="https://www.linta.com">www.linta.com</a> or an authorized retailer
-        is required. LINTA is not responsible for any incidental, consequential, or indirect
+        purchase from <a href="https://www.anhzorvena.com">www.anhzorvena.com</a> or an authorized retailer
+        is required. ANH ZORVENA is not responsible for any incidental, consequential, or indirect
         damages arising from the use of our products. Some states do not allow the exclusion or
         limitation of incidental or consequential damages, so the above limitation may not apply
         to you.
@@ -141,11 +141,11 @@ export default function WarrantyPolicyPage() {
         If you have any questions about our Warranty Policy, please contact us:
       </p>
       <p>
-        LINTA LLC<br />
-        3245 Ironwood Drive, Suite 200<br />
-        Wilmington, DE 19801, USA<br />
-        Email: <a href="mailto:support@linta.com">support@linta.com</a><br />
-        Phone: +1 (800) 555-0142
+        ANH ZORVENA LLC<br />
+        9980 S 300 W STE 700<br />
+        Sandy, UT 84070, USA<br />
+        Email: <a href="mailto:support@anhzorvena.com">support@anhzorvena.com</a><br />
+
       </p>
     </div>
   );

@@ -8,12 +8,12 @@ export default function CookieBanner() {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    const consent = localStorage.getItem("linta-cookie-consent");
+    const consent = localStorage.getItem("anhzorvena-cookie-consent");
     if (!consent) setShow(true);
   }, []);
 
   const handleAccept = () => {
-    localStorage.setItem("linta-cookie-consent", "accepted");
+    localStorage.setItem("anhzorvena-cookie-consent", "accepted");
     setShow(false);
   };
 
@@ -29,7 +29,7 @@ export default function CookieBanner() {
         >
           <div className="glass-panel rounded-2xl p-5 shadow-xl border border-[var(--border)]">
             <p className="text-sm text-[var(--text)] mb-3">
-              We use necessary cookies to keep your cart and browsing session working. No tracking or analytics cookies are used at this time. See our{" "}
+              We use browser storage to save your cart and local profile on this device. No tracking or analytics cookies are used at this time. See our{" "}
               <Link href="/policies/cookie" className="link-underline font-medium" style={{ color: "var(--accent)" }}>
                 Cookie Policy
               </Link>.

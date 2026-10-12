@@ -15,13 +15,16 @@ export default function Header() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [hydrated, setHydrated] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
   const isHomePage = pathname === "/";
-  const totalItems = useCartStore((s) => s.items.reduce((sum, i) => sum + i.quantity, 0));
+  const storedTotalItems = useCartStore((s) => s.items.reduce((sum, i) => sum + i.quantity, 0));
+  const totalItems = hydrated ? storedTotalItems : 0;
   const toggleCart = useCartStore((s) => s.toggleCart);
 
   useEffect(() => {
+    setHydrated(true);
     const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
@@ -54,10 +57,10 @@ export default function Header() {
           <div className="flex items-center justify-between gap-4 py-4">
             <Link href="/" className="flex items-center gap-2 shrink-0">
               <span
-                className="text-xl sm:text-2xl font-bold tracking-[0.08em]"
+                className="text-base sm:text-xl font-bold tracking-[0.04em]"
                 style={{ fontFamily: "var(--font-display)" }}
               >
-                LINTA
+                ANH ZORVENA
               </span>
             </Link>
 
@@ -160,8 +163,8 @@ export default function Header() {
                     exit={{ opacity: 0, y: -8 }}
                     className="absolute right-0 top-full mt-3 w-52 border border-[var(--border)] bg-[var(--bg)] p-2 text-[var(--text)] shadow-xl"
                   >
-                    <Link href="/auth/login" onClick={() => setAccountOpen(false)} className="block px-3 py-2 text-sm font-medium hover:bg-[var(--surface)]">
-                      Sign in
+                    <Link href="/account" onClick={() => setAccountOpen(false)} className="block px-3 py-2 text-sm font-medium hover:bg-[var(--surface)]">
+                      My local account
                     </Link>
                     <Link href="/auth/register" onClick={() => setAccountOpen(false)} className="block px-3 py-2 text-sm font-medium hover:bg-[var(--surface)]">
                       Create account
@@ -193,7 +196,7 @@ export default function Header() {
             >
               <div className="flex items-center justify-between mb-8">
                 <span className="text-xl font-bold" style={{ fontFamily: "var(--font-display)" }}>
-                  LINTA
+                  ANH ZORVENA
                 </span>
                 <button onClick={() => setMobileOpen(false)} className="p-2 rounded-full hover:bg-[var(--surface)]" aria-label="Close menu">
                   <X className="h-5 w-5" />

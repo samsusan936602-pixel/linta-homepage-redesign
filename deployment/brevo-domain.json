@@ -1,0 +1,32 @@
+{
+  "domain": "anhzorvena.com",
+  "verified": true,
+  "authenticated": true,
+  "dns_records": {
+    "dkim_record": null,
+    "dkim1Record": {
+      "type": "CNAME",
+      "value": "b1.anhzorvena-com.dkim.brevo.com",
+      "host_name": "brevo1._domainkey",
+      "status": true
+    },
+    "dkim2Record": {
+      "type": "CNAME",
+      "value": "b2.anhzorvena-com.dkim.brevo.com",
+      "host_name": "brevo2._domainkey",
+      "status": true
+    },
+    "brevo_code": {
+      "type": "TXT",
+      "value": "brevo-code:5cfadc4b8d1c143b1f6c813e426710f3",
+      "host_name": "@",
+      "status": true
+    },
+    "dmarc_record": {
+      "type": "TXT",
+      "value": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+      "host_name": "_dmarc",
+      "status": true
+    }
+  }
+}

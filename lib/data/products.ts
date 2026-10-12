@@ -13,11 +13,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c09e95fbf61dc5c4dccb.jpg", "/images/products/8bd282732524a0e12c36.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Refresh fabrics anywhere. Gleener® Swift Plus™ Fabric Shaver and Lint Brush is a compact, battery-free tool designed to remove pilling, bobbles, fuzz, lint, and pet hair from clothing, upholstery, and home textiles. Featuring Fabric Safe Edge™ #2 for everyday fabrics and a snap-in lint brush for finishing touches, Swift Plus delivers professional results without blades, motors, or electricity.  Ho",
-    "sku": "LINTA-DEF-001",
+    "sku": "AZ-DEF-001",
     "variants": [
-    { "id": "v-1-1", "title": "Standard", "price": 17.99, "available": true, "sku": "LINTA-DEF-001-1" },
-    { "id": "v-1-2", "title": "Premium", "price": 26.98, "available": true, "sku": "LINTA-DEF-001-2" },
-    { "id": "v-1-3", "title": "Refill Pack", "price": 10.79, "available": true, "sku": "LINTA-DEF-001-3" }
+    { "id": "v-1-1", "title": "Standard", "price": 17.99, "available": true, "sku": "AZ-DEF-001-1" },
+    { "id": "v-1-2", "title": "Premium", "price": 26.98, "available": true, "sku": "AZ-DEF-001-2" },
+    { "id": "v-1-3", "title": "Refill Pack", "price": 10.79, "available": true, "sku": "AZ-DEF-001-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -36,11 +36,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/36bd918b6380b03f9880.jpg", "/images/products/1ac61b15d22530a0519c.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Ready when you are.         Swift™ is a must-have tool for wardrobe and upholstery care. With no batteries required, its 2 interchangeable Fabric-Safe Edges™ remove pilling, bobbles, and fuzz from most fabrics.            Compact, gentle, and easy to use, Swift fits in your purse, desk drawer, or suitcase, with the extra edge conveniently stored inside the ergonomic handle.            How to Use  ",
-    "sku": "LINTA-DEF-002",
+    "sku": "AZ-DEF-002",
     "variants": [
-    { "id": "v-2-1", "title": "Standard", "price": 13.99, "available": true, "sku": "LINTA-DEF-002-1" },
-    { "id": "v-2-2", "title": "Premium", "price": 20.98, "available": false, "sku": "LINTA-DEF-002-2" },
-    { "id": "v-2-3", "title": "Refill Pack", "price": 8.39, "available": false, "sku": "LINTA-DEF-002-3" }
+    { "id": "v-2-1", "title": "Standard", "price": 13.99, "available": true, "sku": "AZ-DEF-002-1" },
+    { "id": "v-2-2", "title": "Premium", "price": 20.98, "available": true, "sku": "AZ-DEF-002-2" },
+    { "id": "v-2-3", "title": "Refill Pack", "price": 8.39, "available": true, "sku": "AZ-DEF-002-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -59,11 +59,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c174739fb6482df0687c.jpg", "/images/products/23b829dc2b757dccf7cd.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save Your Sweaters.         Gleener® Sweater Saver is a travel-sized fabric shaver designed to remove pilling, bobbles, and fuzz from medium-weight fabrics like cashmere, merino, finer knits, fleece, wool coats, and more.            Battery-free and made with post-consumer recycled plastic, this compact fabric comb easily fits in your purse, pocket, desk drawer, or travel bag so you can refresh yo",
-    "sku": "LINTA-DEF-003",
+    "sku": "AZ-DEF-003",
     "variants": [
-    { "id": "v-3-1", "title": "Standard", "price": 6.99, "available": true, "sku": "LINTA-DEF-003-1" },
-    { "id": "v-3-2", "title": "Premium", "price": 10.48, "available": true, "sku": "LINTA-DEF-003-2" },
-    { "id": "v-3-3", "title": "Refill Pack", "price": 4.19, "available": true, "sku": "LINTA-DEF-003-3" }
+    { "id": "v-3-1", "title": "Standard", "price": 6.99, "available": true, "sku": "AZ-DEF-003-1" },
+    { "id": "v-3-2", "title": "Premium", "price": 10.48, "available": true, "sku": "AZ-DEF-003-2" },
+    { "id": "v-3-3", "title": "Refill Pack", "price": 4.19, "available": true, "sku": "AZ-DEF-003-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -82,11 +82,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/7565c66e74906e1cca26.jpg", "/images/products/357820ea303bd375864c.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save Your Faves. From sweaters and suits to sofas and bedding, Gleener helps extend the life of your favourite clothing, upholstery, and linens. Its three interchangeable Fabric-Safe Edges™ safely remove pilling, lint, and pet hair from virtually any fabric, while the built-in lint brush leaves every surface looking polished. Battery-free and designed to last, Gleener is a smarter, more sustainabl",
-    "sku": "LINTA-DEF-004",
+    "sku": "AZ-DEF-004",
     "variants": [
-    { "id": "v-4-1", "title": "Standard", "price": 19.99, "available": true, "sku": "LINTA-DEF-004-1" },
-    { "id": "v-4-2", "title": "Premium", "price": 29.98, "available": false, "sku": "LINTA-DEF-004-2" },
-    { "id": "v-4-3", "title": "Refill Pack", "price": 11.99, "available": false, "sku": "LINTA-DEF-004-3" }
+    { "id": "v-4-1", "title": "Standard", "price": 19.99, "available": true, "sku": "AZ-DEF-004-1" },
+    { "id": "v-4-2", "title": "Premium", "price": 29.98, "available": true, "sku": "AZ-DEF-004-2" },
+    { "id": "v-4-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "AZ-DEF-004-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -105,11 +105,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/fa2035464da7595718e2.jpg", "/images/products/c64a0d984b590f6fdc2b.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save Your Faves.         From sweaters and suits to sofas and bedding, Gleener helps extend the life of your favourite clothing, upholstery, and linens. Its three interchangeable Fabric-Safe Edges™ safely remove pilling, lint, and pet hair from virtually any fabric, while the built-in lint brush leaves every surface looking polished.            Battery-free and designed to last, Gleener is a smart",
-    "sku": "LINTA-DEF-005",
+    "sku": "AZ-DEF-005",
     "variants": [
-    { "id": "v-5-1", "title": "Standard", "price": 19.99, "available": true, "sku": "LINTA-DEF-005-1" },
-    { "id": "v-5-2", "title": "Premium", "price": 29.98, "available": false, "sku": "LINTA-DEF-005-2" },
-    { "id": "v-5-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "LINTA-DEF-005-3" }
+    { "id": "v-5-1", "title": "Standard", "price": 19.99, "available": true, "sku": "AZ-DEF-005-1" },
+    { "id": "v-5-2", "title": "Premium", "price": 29.98, "available": true, "sku": "AZ-DEF-005-2" },
+    { "id": "v-5-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "AZ-DEF-005-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -128,11 +128,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/3513b96f207329fc69d2.jpg", "/images/products/84d2aec5cdb77715dabe.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "GL-ACAP-US     Save your faves.         The Gleener® Universal Edge Set includes all 3 standard-sized Fabric Safe Edges™ compatible with all Gleener Fabric Shavers, including Original, Compact, and Swift.            Perfect for replacing lost or worn edges or keeping your favorite fabric shaver performing like new. From sweaters and coats to upholstery and bedding, Gleener helps extend the life of",
-    "sku": "LINTA-DEF-006",
+    "sku": "AZ-DEF-006",
     "variants": [
-    { "id": "v-6-1", "title": "Standard", "price": 6.99, "available": true, "sku": "LINTA-DEF-006-1" },
-    { "id": "v-6-2", "title": "Premium", "price": 10.48, "available": true, "sku": "LINTA-DEF-006-2" },
-    { "id": "v-6-3", "title": "Refill Pack", "price": 4.19, "available": true, "sku": "LINTA-DEF-006-3" }
+    { "id": "v-6-1", "title": "Standard", "price": 6.99, "available": true, "sku": "AZ-DEF-006-1" },
+    { "id": "v-6-2", "title": "Premium", "price": 10.48, "available": true, "sku": "AZ-DEF-006-2" },
+    { "id": "v-6-3", "title": "Refill Pack", "price": 4.19, "available": true, "sku": "AZ-DEF-006-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -151,11 +151,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c3a93c3a09683741e2ab.png", "/images/products/349c3239b10d0b744734.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save Your Faves.         From sweaters and suits to sofas and bedding, Gleener helps extend the life of your favourite clothing, upholstery, and linens. Its three interchangeable Fabric-Safe Edges™ safely remove pilling, lint, and pet hair from virtually any fabric, while the built-in lint brush leaves every surface looking polished.            Battery-free and designed to last, Gleener is a smart",
-    "sku": "LINTA-DEF-007",
+    "sku": "AZ-DEF-007",
     "variants": [
-    { "id": "v-7-1", "title": "Standard", "price": 19.99, "available": true, "sku": "LINTA-DEF-007-1" },
-    { "id": "v-7-2", "title": "Premium", "price": 29.98, "available": true, "sku": "LINTA-DEF-007-2" },
-    { "id": "v-7-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "LINTA-DEF-007-3" }
+    { "id": "v-7-1", "title": "Standard", "price": 19.99, "available": true, "sku": "AZ-DEF-007-1" },
+    { "id": "v-7-2", "title": "Premium", "price": 29.98, "available": true, "sku": "AZ-DEF-007-2" },
+    { "id": "v-7-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "AZ-DEF-007-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -174,11 +174,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/3720b237b92fb1754318.jpg", "/images/products/a4b88bd256287594cdbb.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save Your Faves. The Compact Gleener is your pocket-sized solution for a polished look wherever life takes you. This sleek, travel-ready fabric shaver features 3 interchangeable Fabric Safe Edges™ to gently eliminate fuzz, lint, and pet hair from virtually any fabric—just like its big sibling, but in a smaller, smarter form. Smaller than a glasses case, the Compact Gleener fits into your bag, draw",
-    "sku": "LINTA-DEF-008",
+    "sku": "AZ-DEF-008",
     "variants": [
-    { "id": "v-8-1", "title": "Standard", "price": 18.99, "available": true, "sku": "LINTA-DEF-008-1" },
-    { "id": "v-8-2", "title": "Premium", "price": 28.48, "available": false, "sku": "LINTA-DEF-008-2" },
-    { "id": "v-8-3", "title": "Refill Pack", "price": 11.39, "available": false, "sku": "LINTA-DEF-008-3" }
+    { "id": "v-8-1", "title": "Standard", "price": 18.99, "available": true, "sku": "AZ-DEF-008-1" },
+    { "id": "v-8-2", "title": "Premium", "price": 28.48, "available": true, "sku": "AZ-DEF-008-2" },
+    { "id": "v-8-3", "title": "Refill Pack", "price": 11.39, "available": true, "sku": "AZ-DEF-008-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -197,11 +197,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/f0a4b0bd7fbe129b1fcf.jpg", "/images/products/1785fcef4810f9cabade.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Save your faves.         The Gleener® Universal Edge Set includes 6 standard-sized Fabric Safe Edges™ compatible with all Gleener Fabric Shavers, including Original, Compact, and Swift.            Perfect for replacing lost or worn edges, stocking up for big gleening projects, or keeping your fabric shaver performing like new.            How to Use                     Select the appropriate Fabric",
-    "sku": "LINTA-DEF-009",
+    "sku": "AZ-DEF-009",
     "variants": [
-    { "id": "v-9-1", "title": "Standard", "price": 9.99, "available": true, "sku": "LINTA-DEF-009-1" },
-    { "id": "v-9-2", "title": "Premium", "price": 14.98, "available": true, "sku": "LINTA-DEF-009-2" },
-    { "id": "v-9-3", "title": "Refill Pack", "price": 5.99, "available": false, "sku": "LINTA-DEF-009-3" }
+    { "id": "v-9-1", "title": "Standard", "price": 9.99, "available": true, "sku": "AZ-DEF-009-1" },
+    { "id": "v-9-2", "title": "Premium", "price": 14.98, "available": true, "sku": "AZ-DEF-009-2" },
+    { "id": "v-9-3", "title": "Refill Pack", "price": 5.99, "available": true, "sku": "AZ-DEF-009-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -220,11 +220,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b2419875b220103605c1.jpg", "/images/products/d022e02a804c0d1ab0ae.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "Our Sweater Comb is back! Comb to gently depill and lift fuzz from knits​ and sweaters Suitable for use on fine knitwear and outerwear, including wool and cashmere Easy to use comb is compact and perfect for travel Two meticulously crafted fine metal mesh screens on a beechwood handle​  4.75” x 3” x 3/8” Treat your knit fabrics like heirlooms with The Laundress Sweater Comb. Ideal for everything f",
-    "sku": "LINTA-DEF-010",
+    "sku": "AZ-DEF-010",
     "variants": [
-    { "id": "v-10-1", "title": "Standard", "price": 22, "available": true, "sku": "LINTA-DEF-010-1" },
-    { "id": "v-10-2", "title": "Premium", "price": 33, "available": true, "sku": "LINTA-DEF-010-2" },
-    { "id": "v-10-3", "title": "Refill Pack", "price": 13.2, "available": true, "sku": "LINTA-DEF-010-3" }
+    { "id": "v-10-1", "title": "Standard", "price": 22, "available": true, "sku": "AZ-DEF-010-1" },
+    { "id": "v-10-2", "title": "Premium", "price": 33, "available": true, "sku": "AZ-DEF-010-2" },
+    { "id": "v-10-3", "title": "Refill Pack", "price": 13.2, "available": true, "sku": "AZ-DEF-010-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "thelaundress.com" },
@@ -239,15 +239,15 @@ export const allProducts: Product[] = [
     "title": "VASSON Fabric Shaver, Electric Lint Remover Rechargeable, Lint Shaver, Sweater Shavers to Remove Pilling, Sweater Defuzzer, Depillers for Clothes, Furniture (Dark Grey)",
     "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
     "handle": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
-    "price": 23.99,
+    "price": 72.99,
     "images": ["/images/products/6fb59da90178f3d07b77.jpg", "/images/products/f041ce0edecef3829507.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ Effortless Fabric Revival: The upgraded VASSON fabric shaver effortlessly removes lint, fuzz, and pills from clothes, sweaters, blankets, upholstery, curtains, and more, giving them a renewed and fresh appearance. ✅ Rechargeable and Cordless: With a long-lasting rechargeable battery that provides up to 4.5 hours of runtime, our fabric shaver offers convenient cordless operation. Use the included",
-    "sku": "LINTA-DEF-011",
+    "sku": "AZ-DEF-011",
     "variants": [
-    { "id": "v-11-1", "title": "Standard", "price": 23.99, "available": true, "sku": "LINTA-DEF-011-1" },
-    { "id": "v-11-2", "title": "Premium", "price": 35.98, "available": false, "sku": "LINTA-DEF-011-2" },
-    { "id": "v-11-3", "title": "Refill Pack", "price": 14.39, "available": false, "sku": "LINTA-DEF-011-3" }
+    { "id": "v-11-1", "title": "Standard", "price": 72.99, "available": true, "sku": "AZ-DEF-011-1" },
+    { "id": "v-11-2", "title": "Premium", "price": 79.99, "available": true, "sku": "AZ-DEF-011-2" },
+    { "id": "v-11-3", "title": "Refill Pack", "price": 14.39, "available": true, "sku": "AZ-DEF-011-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -266,11 +266,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/08ea0982c67a3452e5c4.jpg", "/images/products/3910edc2b62e2fea5394.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ 6-pack Self-sharpening Blades: Durable and stay sharp even in the long run, Only applies to HHLR02 fabric shaver.",
-    "sku": "LINTA-DEF-012",
+    "sku": "AZ-DEF-012",
     "variants": [
-    { "id": "v-12-1", "title": "Standard", "price": 11.99, "available": true, "sku": "LINTA-DEF-012-1" },
-    { "id": "v-12-2", "title": "Premium", "price": 17.98, "available": true, "sku": "LINTA-DEF-012-2" },
-    { "id": "v-12-3", "title": "Refill Pack", "price": 7.19, "available": true, "sku": "LINTA-DEF-012-3" }
+    { "id": "v-12-1", "title": "Standard", "price": 11.99, "available": true, "sku": "AZ-DEF-012-1" },
+    { "id": "v-12-2", "title": "Premium", "price": 17.98, "available": true, "sku": "AZ-DEF-012-2" },
+    { "id": "v-12-3", "title": "Refill Pack", "price": 7.19, "available": true, "sku": "AZ-DEF-012-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -283,17 +283,17 @@ export const allProducts: Product[] = [
   {
     "id": "p-13",
     "title": "VASSON (6 Pack) Fabric Shaver Replacement Blades Compatible with VASSON Dual-Head Sweater Shavers",
-    "slug": "vasson-6-pack-fabric-shaver-replacement-blades-compatible-wi",
-    "handle": "vasson-6-pack-fabric-shaver-replacement-blades-compatible-wi",
+    "slug": "vasson-6-pack-fabric-shaver-replacement-blades-compatible-wi-2",
+    "handle": "vasson-6-pack-fabric-shaver-replacement-blades-compatible-wi-2",
     "price": 11.99,
     "images": ["/images/products/3b1cfc3707a04fd7f077.jpg", "/images/products/df0c3b27debe1381150a.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ 6-pack Self-sharpening Blades: Durable and stay sharp even in the long run, Only applies to HHLR01 fabric shaver.",
-    "sku": "LINTA-DEF-013",
+    "sku": "AZ-DEF-013",
     "variants": [
-    { "id": "v-13-1", "title": "Standard", "price": 11.99, "available": true, "sku": "LINTA-DEF-013-1" },
-    { "id": "v-13-2", "title": "Premium", "price": 17.98, "available": true, "sku": "LINTA-DEF-013-2" },
-    { "id": "v-13-3", "title": "Refill Pack", "price": 7.19, "available": true, "sku": "LINTA-DEF-013-3" }
+    { "id": "v-13-1", "title": "Standard", "price": 11.99, "available": true, "sku": "AZ-DEF-013-1" },
+    { "id": "v-13-2", "title": "Premium", "price": 17.98, "available": true, "sku": "AZ-DEF-013-2" },
+    { "id": "v-13-3", "title": "Refill Pack", "price": 7.19, "available": true, "sku": "AZ-DEF-013-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -306,17 +306,17 @@ export const allProducts: Product[] = [
   {
     "id": "p-14",
     "title": "VASSON Fabric Shaver, Electric Lint Remover Rechargeable, Lint Shaver, Sweater Shavers to Remove Pilling, Sweater Defuzzer, Depillers for Clothes, Furniture (Ivory White)",
-    "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
-    "handle": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
-    "price": 23.99,
+    "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-2",
+    "handle": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-2",
+    "price": 72.99,
     "images": ["/images/products/5658988a38c589f94aed.jpg", "/images/products/6f0009b3c92c079be2b0.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ Effortless Fabric Revival: The upgraded VASSON fabric shaver effortlessly removes lint, fuzz, and pills from clothes, sweaters, blankets, upholstery, curtains, and more, giving them a renewed and fresh appearance. ✅ Rechargeable and Cordless: With a long-lasting rechargeable battery that provides up to 4.5 hours of runtime, our fabric shaver offers convenient cordless operation. Use the included",
-    "sku": "LINTA-DEF-014",
+    "sku": "AZ-DEF-014",
     "variants": [
-    { "id": "v-14-1", "title": "Standard", "price": 23.99, "available": true, "sku": "LINTA-DEF-014-1" },
-    { "id": "v-14-2", "title": "Premium", "price": 35.98, "available": false, "sku": "LINTA-DEF-014-2" },
-    { "id": "v-14-3", "title": "Refill Pack", "price": 14.39, "available": false, "sku": "LINTA-DEF-014-3" }
+    { "id": "v-14-1", "title": "Standard", "price": 72.99, "available": true, "sku": "AZ-DEF-014-1" },
+    { "id": "v-14-2", "title": "Premium", "price": 79.99, "available": true, "sku": "AZ-DEF-014-2" },
+    { "id": "v-14-3", "title": "Refill Pack", "price": 14.39, "available": true, "sku": "AZ-DEF-014-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -331,15 +331,15 @@ export const allProducts: Product[] = [
     "title": "VASSON 2023 Upgraded Fabric Shaver, Rechargeable Lint Remover, Sweater Shavers to Remove Pilling, Electric Lint Shaver, Sweater Defuzzer, Pilling Remover for Clothes and Furniture",
     "slug": "vasson-2023-upgraded-fabric-shaver-rechargeable-lint-remover",
     "handle": "vasson-2023-upgraded-fabric-shaver-rechargeable-lint-remover",
-    "price": 33.99,
+    "price": 74.99,
     "images": ["/images/products/3da06c064bf605593c65.jpg", "/images/products/f833b395bc4f68e868e2.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ Redefined Fabric Shaver: The fabric shaver for clothes and furniture uses a 5.4' full-metal head that offers improved de-pilling efficiency as well as being more durable. This sweater shaver is gentle on clothes and won’t leave behind any marks or tears so you can safely use it on even delicate shirts or large furniture. ✅ Easy to Use: Compared with conventional defuzzers that need manual adjust",
-    "sku": "LINTA-DEF-015",
+    "sku": "AZ-DEF-015",
     "variants": [
-    { "id": "v-15-1", "title": "Standard", "price": 33.99, "available": true, "sku": "LINTA-DEF-015-1" },
-    { "id": "v-15-2", "title": "Premium", "price": 50.98, "available": false, "sku": "LINTA-DEF-015-2" },
-    { "id": "v-15-3", "title": "Refill Pack", "price": 20.39, "available": true, "sku": "LINTA-DEF-015-3" }
+    { "id": "v-15-1", "title": "Standard", "price": 74.99, "available": true, "sku": "AZ-DEF-015-1" },
+    { "id": "v-15-2", "title": "Premium", "price": 79.99, "available": true, "sku": "AZ-DEF-015-2" },
+    { "id": "v-15-3", "title": "Refill Pack", "price": 20.39, "available": true, "sku": "AZ-DEF-015-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -358,11 +358,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/93e8292d50b9d4609f7b.jpg", "/images/products/37b4eaefad6eb70579e4.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅Rechargeable lint shaver: The upgraded VASSON sweater shaver is equipped with a 2500mAh rechargeable battery that can deliver up to 4.5 hours of use on a full charge. The long battery life allows you to defuzz about 10 sweaters or clothes and can be easily recharged using the USB so you don’t have to keep replacing batteries ✅Suitable For All Fabric Types: This heavy duty fabric shaver fuzz remov",
-    "sku": "LINTA-DEF-016",
+    "sku": "AZ-DEF-016",
     "variants": [
-    { "id": "v-16-1", "title": "Standard", "price": 25.99, "available": true, "sku": "LINTA-DEF-016-1" },
-    { "id": "v-16-2", "title": "Premium", "price": 38.98, "available": true, "sku": "LINTA-DEF-016-2" },
-    { "id": "v-16-3", "title": "Refill Pack", "price": 15.59, "available": false, "sku": "LINTA-DEF-016-3" }
+    { "id": "v-16-1", "title": "Standard", "price": 25.99, "available": true, "sku": "AZ-DEF-016-1" },
+    { "id": "v-16-2", "title": "Premium", "price": 38.98, "available": true, "sku": "AZ-DEF-016-2" },
+    { "id": "v-16-3", "title": "Refill Pack", "price": 15.59, "available": true, "sku": "AZ-DEF-016-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -375,17 +375,17 @@ export const allProducts: Product[] = [
   {
     "id": "p-17",
     "title": "VASSON Fabric Shaver, Electric Lint Remover, Rechargeable Lint Shaver, Sweater Shavers to Remove Pilling, Large Fuzz Remover for Clothes Couch Furniture",
-    "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
-    "handle": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint",
-    "price": 35.99,
+    "slug": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-3",
+    "handle": "vasson-fabric-shaver-electric-lint-remover-rechargeable-lint-3",
+    "price": 76.99,
     "images": ["/images/products/5d42c3c772fccdef4a33.jpg", "/images/products/56974d91fd218f689b2b.jpg"],
     "categorySlug": "sweater-defuzzers",
     "description": "✅ Quick And Efficient Fabric Shaver - This fabric remover features a dual-head design that lets you cut through excess loose threads, fuzz balls, and lint to help you easily depill and defuzz your clothes. With two high-speed motors, VASSON defuzzer can help you to get rid of every bit of fur and gives your pilled, fuzzy garments a fresh look in just a few minutes. ✅ Suitable For All Types Of Fabr",
-    "sku": "LINTA-DEF-017",
+    "sku": "AZ-DEF-017",
     "variants": [
-    { "id": "v-17-1", "title": "Standard", "price": 35.99, "available": true, "sku": "LINTA-DEF-017-1" },
-    { "id": "v-17-2", "title": "Premium", "price": 53.98, "available": true, "sku": "LINTA-DEF-017-2" },
-    { "id": "v-17-3", "title": "Refill Pack", "price": 21.59, "available": false, "sku": "LINTA-DEF-017-3" }
+    { "id": "v-17-1", "title": "Standard", "price": 76.99, "available": true, "sku": "AZ-DEF-017-1" },
+    { "id": "v-17-2", "title": "Premium", "price": 79.99, "available": true, "sku": "AZ-DEF-017-2" },
+    { "id": "v-17-3", "title": "Refill Pack", "price": 21.59, "available": true, "sku": "AZ-DEF-017-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -404,11 +404,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/76da4456014140d8a470.jpg", "/images/products/255afa8718ea0b6d0951.jpg"],
     "categorySlug": "folding-boards",
     "description": "Save by purchasing the 2-Pack Combo in our classic colors! This is THE Original FlipFold- The Ultimate Folding Tool. Easy to use, cuts your folding time in half, increases productivity, and gives you uniform fold presentation every time. FlipFold's unique patented design features a series of ventilated panels that reduce static cling and 'pull back' effect. The panels increase folding speed and as",
-    "sku": "LINTA-FLD-018",
+    "sku": "AZ-FLD-018",
     "variants": [
-    { "id": "v-18-1", "title": "Adult Size", "price": 74.99, "available": true, "sku": "LINTA-FLD-018-1" },
-    { "id": "v-18-2", "title": "Junior Size", "price": 59.99, "available": true, "sku": "LINTA-FLD-018-2" },
-    { "id": "v-18-3", "title": "2-Pack Combo", "price": 127.48, "available": false, "sku": "LINTA-FLD-018-3" }
+    { "id": "v-18-1", "title": "Adult Size", "price": 74.99, "available": true, "sku": "AZ-FLD-018-1" },
+    { "id": "v-18-2", "title": "Junior Size", "price": 59.99, "available": true, "sku": "AZ-FLD-018-2" },
+    { "id": "v-18-3", "title": "2-Pack Combo", "price": 127.48, "available": true, "sku": "AZ-FLD-018-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "flipfold.com" },
@@ -427,11 +427,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/2adcc763dcca1621467c.png", "/images/products/78b7228d10956223e39c.jpg"],
     "categorySlug": "folding-boards",
     "description": "Save by purchasing the 2-Pack Combo in our classic colors! This is THE Original FlipFold- The Ultimate Folding Tool. Easy to use, cuts your folding time in half, increases productivity, and gives you uniform fold presentation every time. FlipFold's unique patented design features a series of ventilated panels that reduce static cling and 'pull back' effect. The panels increase folding speed and as",
-    "sku": "LINTA-FLD-019",
+    "sku": "AZ-FLD-019",
     "variants": [
-    { "id": "v-19-1", "title": "Adult Size", "price": 74.99, "available": true, "sku": "LINTA-FLD-019-1" },
-    { "id": "v-19-2", "title": "Junior Size", "price": 59.99, "available": true, "sku": "LINTA-FLD-019-2" },
-    { "id": "v-19-3", "title": "2-Pack Combo", "price": 127.48, "available": false, "sku": "LINTA-FLD-019-3" }
+    { "id": "v-19-1", "title": "Adult Size", "price": 74.99, "available": true, "sku": "AZ-FLD-019-1" },
+    { "id": "v-19-2", "title": "Junior Size", "price": 59.99, "available": true, "sku": "AZ-FLD-019-2" },
+    { "id": "v-19-3", "title": "2-Pack Combo", "price": 127.48, "available": true, "sku": "AZ-FLD-019-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "flipfold.com" },
@@ -450,11 +450,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/aea02e5aed8a4e5ec397.jpg", "/images/products/bf13f790a3eb8c1c1d65.jpg"],
     "categorySlug": "folding-boards",
     "description": "This is THE Original FlipFold- The Ultimate Folding Tool. Easy to use, cuts your folding time in half, increases productivity, and gives you uniform fold presentation every time.  FlipFold's unique patented design features a series of ventilated panels that reduce static cling and 'pull back' effect. The panels increase folding speed and assure a crisp, flat, uniform fold. Proudly made in the USA.",
-    "sku": "LINTA-FLD-020",
+    "sku": "AZ-FLD-020",
     "variants": [
-    { "id": "v-20-1", "title": "Adult Size", "price": 39.99, "available": true, "sku": "LINTA-FLD-020-1" },
-    { "id": "v-20-2", "title": "Junior Size", "price": 31.99, "available": true, "sku": "LINTA-FLD-020-2" },
-    { "id": "v-20-3", "title": "2-Pack Combo", "price": 67.98, "available": false, "sku": "LINTA-FLD-020-3" }
+    { "id": "v-20-1", "title": "Adult Size", "price": 39.99, "available": true, "sku": "AZ-FLD-020-1" },
+    { "id": "v-20-2", "title": "Junior Size", "price": 31.99, "available": true, "sku": "AZ-FLD-020-2" },
+    { "id": "v-20-3", "title": "2-Pack Combo", "price": 67.98, "available": true, "sku": "AZ-FLD-020-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "flipfold.com" },
@@ -473,11 +473,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/dac8cab03a9b49105e7b.jpg", "/images/products/d4d05a037a62c5d9e935.jpg"],
     "categorySlug": "folding-boards",
     "description": "This is THE Original FlipFold- The Ultimate Folding Tool. Easy to use, cuts your laundry folding time in half, increases productivity, and gives you uniform fold presentation every time. FlipFold's unique patented design features a series of ventilated panels that reduce static cling and 'pull back' effect. The panels increase folding speed and assure a crisp, flat, uniform fold. Proudly made in t",
-    "sku": "LINTA-FLD-021",
+    "sku": "AZ-FLD-021",
     "variants": [
-    { "id": "v-21-1", "title": "Adult Size", "price": 39.99, "available": true, "sku": "LINTA-FLD-021-1" },
-    { "id": "v-21-2", "title": "Junior Size", "price": 31.99, "available": false, "sku": "LINTA-FLD-021-2" },
-    { "id": "v-21-3", "title": "2-Pack Combo", "price": 67.98, "available": true, "sku": "LINTA-FLD-021-3" }
+    { "id": "v-21-1", "title": "Adult Size", "price": 39.99, "available": true, "sku": "AZ-FLD-021-1" },
+    { "id": "v-21-2", "title": "Junior Size", "price": 31.99, "available": true, "sku": "AZ-FLD-021-2" },
+    { "id": "v-21-3", "title": "2-Pack Combo", "price": 67.98, "available": true, "sku": "AZ-FLD-021-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "flipfold.com" },
@@ -496,11 +496,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/6e0725381f66fba67b74.jpg", "/images/products/975534319fe0184a34d0.jpg"],
     "categorySlug": "shoe-care",
     "description": "Quick Wipes Essential 30 Pack",
-    "sku": "LINTA-SHO-022",
+    "sku": "AZ-SHO-022",
     "variants": [
-    { "id": "v-22-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "LINTA-SHO-022-1" },
-    { "id": "v-22-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "LINTA-SHO-022-2" },
-    { "id": "v-22-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "LINTA-SHO-022-3" }
+    { "id": "v-22-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "AZ-SHO-022-1" },
+    { "id": "v-22-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "AZ-SHO-022-2" },
+    { "id": "v-22-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "AZ-SHO-022-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -519,11 +519,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/3f4a52950dd9b074f38d.webp", "/images/products/27e6c934977ba226099b.jpg"],
     "categorySlug": "shoe-care",
     "description": "Quick Wipes 12 Pack",
-    "sku": "LINTA-SHO-023",
+    "sku": "AZ-SHO-023",
     "variants": [
-    { "id": "v-23-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "LINTA-SHO-023-1" },
-    { "id": "v-23-2", "title": "Premium Kit", "price": 16, "available": false, "sku": "LINTA-SHO-023-2" },
-    { "id": "v-23-3", "title": "Refill Bottle", "price": 5, "available": false, "sku": "LINTA-SHO-023-3" }
+    { "id": "v-23-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "AZ-SHO-023-1" },
+    { "id": "v-23-2", "title": "Premium Kit", "price": 16, "available": true, "sku": "AZ-SHO-023-2" },
+    { "id": "v-23-3", "title": "Refill Bottle", "price": 5, "available": true, "sku": "AZ-SHO-023-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -538,15 +538,15 @@ export const allProducts: Product[] = [
     "title": "Repel Bundle",
     "slug": "repel-bundle",
     "handle": "repel-bundle",
-    "price": 33,
+    "price": 74.99,
     "images": ["/images/products/3b3045db93fc52ee1afa.jpg", "/images/products/da2f413afa6c2c04cebf.jpg"],
     "categorySlug": "shoe-care",
     "description": "The complete protection system—start fresh and stay protected. The Jason Markk Repel Bundle pairs our ready-to-use Stain &amp; Water Repellent Spray with a convenient refill pouch, giving you everything you need to defend against the elements while reducing waste. Powered by a PFAS-free formula, Repel creates an invisible, breathable barrier that helps prevent liquids and stains from setting into ",
-    "sku": "LINTA-SHO-024",
+    "sku": "AZ-SHO-024",
     "variants": [
-    { "id": "v-24-1", "title": "Standard Kit", "price": 33, "available": true, "sku": "LINTA-SHO-024-1" },
-    { "id": "v-24-2", "title": "Premium Kit", "price": 52.8, "available": true, "sku": "LINTA-SHO-024-2" },
-    { "id": "v-24-3", "title": "Refill Bottle", "price": 16.5, "available": false, "sku": "LINTA-SHO-024-3" }
+    { "id": "v-24-1", "title": "Standard Kit", "price": 74.99, "available": true, "sku": "AZ-SHO-024-1" },
+    { "id": "v-24-2", "title": "Premium Kit", "price": 79.99, "available": true, "sku": "AZ-SHO-024-2" },
+    { "id": "v-24-3", "title": "Refill Bottle", "price": 16.5, "available": true, "sku": "AZ-SHO-024-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -565,11 +565,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/8b6579df7de3d09051f5.jpg", "/images/products/5a77a2c94da74eaf016f.jpg"],
     "categorySlug": "shoe-care",
     "description": "Keep your footwear protected without the waste. The Jason Markk Stain &amp; Water Repellent Spray Refill delivers the same powerful, breathable protection you trust—now in a more sustainable format designed to extend the life of your existing Repel bottle. Engineered with a PFAS-free formula, this refill creates a durable barrier that repels liquids and prevents stains from setting in, all while m",
-    "sku": "LINTA-SHO-025",
+    "sku": "AZ-SHO-025",
     "variants": [
-    { "id": "v-25-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "LINTA-SHO-025-1" },
-    { "id": "v-25-2", "title": "Premium Kit", "price": 24, "available": false, "sku": "LINTA-SHO-025-2" },
-    { "id": "v-25-3", "title": "Refill Bottle", "price": 7.5, "available": false, "sku": "LINTA-SHO-025-3" }
+    { "id": "v-25-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "AZ-SHO-025-1" },
+    { "id": "v-25-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "AZ-SHO-025-2" },
+    { "id": "v-25-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "AZ-SHO-025-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -588,11 +588,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/100c8da44e9494e0a93a.png", "/images/products/12e271b2d953c05171c0.jpg"],
     "categorySlug": "shoe-care",
     "description": "The Suede Care Bundle is designed to clean and protect suede and nubuck without compromising texture. Our Premium Deep Cleaning Solution effectively lifts dirt and stains, while the Delicates Cleaning Brush safely scrubs without damaging delicate materials. Finish with Repel, a breathable barrier that helps guard against water and stains. Keep your suede looking fresh and feeling soft with this bu",
-    "sku": "LINTA-SHO-026",
+    "sku": "AZ-SHO-026",
     "variants": [
-    { "id": "v-26-1", "title": "Standard Kit", "price": 71, "available": true, "sku": "LINTA-SHO-026-1" },
-    { "id": "v-26-2", "title": "Premium Kit", "price": 113.6, "available": true, "sku": "LINTA-SHO-026-2" },
-    { "id": "v-26-3", "title": "Refill Bottle", "price": 35.5, "available": true, "sku": "LINTA-SHO-026-3" }
+    { "id": "v-26-1", "title": "Standard Kit", "price": 71, "available": true, "sku": "AZ-SHO-026-1" },
+    { "id": "v-26-2", "title": "Premium Kit", "price": 113.6, "available": true, "sku": "AZ-SHO-026-2" },
+    { "id": "v-26-3", "title": "Refill Bottle", "price": 35.5, "available": true, "sku": "AZ-SHO-026-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -611,11 +611,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b54544a7da744f01e03c.jpg", "/images/products/ad983d6df19573ee9866.jpg"],
     "categorySlug": "shoe-care",
     "description": "This product instantly neutralizes odor-causing bacteria to keep fabrics smelling fresh. Sierra Rain is a clean floral scent with a soft, creamy touch, subtle fruit notes, and an earthy, mossy finish—like fresh rain in the mountains.This product enables you to extend the wear time between washes, lessening the frequency of laundering which reduces water and energy use. It can be used on footwear, ",
-    "sku": "LINTA-SHO-027",
+    "sku": "AZ-SHO-027",
     "variants": [
-    { "id": "v-27-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "LINTA-SHO-027-1" },
-    { "id": "v-27-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "LINTA-SHO-027-2" },
-    { "id": "v-27-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "LINTA-SHO-027-3" }
+    { "id": "v-27-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "AZ-SHO-027-1" },
+    { "id": "v-27-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "AZ-SHO-027-2" },
+    { "id": "v-27-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "AZ-SHO-027-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -634,11 +634,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/6d91f314f29257163a2e.jpg", "/images/products/3391c66c71031f8a4731.jpg"],
     "categorySlug": "shoe-care",
     "description": "The Jason Markk Moso Bamboo Charcoal Shoe Inserts remove odors, bacteria, pollutants, allergens, mold and mildew from your shoes. Throw them in when you’re not wearing them and they’ll be completely neutralized in a few days. They’re all-natural, completely fragrance free and non-toxic. To recharge them, place them in direct sunlight for one hour, once a month. Each one can be recharged up to twel",
-    "sku": "LINTA-SHO-028",
+    "sku": "AZ-SHO-028",
     "variants": [
-    { "id": "v-28-1", "title": "Standard Kit", "price": 12, "available": true, "sku": "LINTA-SHO-028-1" },
-    { "id": "v-28-2", "title": "Premium Kit", "price": 19.2, "available": false, "sku": "LINTA-SHO-028-2" },
-    { "id": "v-28-3", "title": "Refill Bottle", "price": 6, "available": false, "sku": "LINTA-SHO-028-3" }
+    { "id": "v-28-1", "title": "Standard Kit", "price": 12, "available": true, "sku": "AZ-SHO-028-1" },
+    { "id": "v-28-2", "title": "Premium Kit", "price": 19.2, "available": true, "sku": "AZ-SHO-028-2" },
+    { "id": "v-28-3", "title": "Refill Bottle", "price": 6, "available": true, "sku": "AZ-SHO-028-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -653,15 +653,15 @@ export const allProducts: Product[] = [
     "title": "\"Shoes Off\" Welcome Mat",
     "slug": "shoes-off-welcome-mat",
     "handle": "shoes-off-welcome-mat",
-    "price": 65,
+    "price": 74.99,
     "images": ["/images/products/fe386058b24b992cb9c1.jpg", "/images/products/f6c1c9f51337ea5acdd2.jpg"],
     "categorySlug": "shoe-care",
     "description": "Creating a 'Culture of Care' begins at your front door. Did you know that some of the microorganisms that hitch a ride on the bottom of your shoes include drug-resistant pathogens, cancer-causing toxins and even microplastics?! Do yourself a favor and give your shoes a good wipe on our new 'Shoes Off' Welcome Mat before entering your home sanctuary - Or better yet, 'Shoes Off'.",
-    "sku": "LINTA-SHO-029",
+    "sku": "AZ-SHO-029",
     "variants": [
-    { "id": "v-29-1", "title": "Standard Kit", "price": 65, "available": true, "sku": "LINTA-SHO-029-1" },
-    { "id": "v-29-2", "title": "Premium Kit", "price": 104, "available": false, "sku": "LINTA-SHO-029-2" },
-    { "id": "v-29-3", "title": "Refill Bottle", "price": 32.5, "available": true, "sku": "LINTA-SHO-029-3" }
+    { "id": "v-29-1", "title": "Standard Kit", "price": 74.99, "available": true, "sku": "AZ-SHO-029-1" },
+    { "id": "v-29-2", "title": "Premium Kit", "price": 104, "available": true, "sku": "AZ-SHO-029-2" },
+    { "id": "v-29-3", "title": "Refill Bottle", "price": 32.5, "available": true, "sku": "AZ-SHO-029-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -680,11 +680,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/641cbed1ffd24640a617.jpg", "/images/products/46e72ffb65145479c0bc.jpg"],
     "categorySlug": "shoe-care",
     "description": "2oz Deep Cleaning Solution Jason Markk Deep Cleaning Solution is a high quality, concentrated, penetrating solution that lifts and cleans soils that are deeply embedded into the material of your cherished wearables. This gentle, foaming solution effectively cleans and conditions and is safe to use on most colors and materials including leather, suede, nubuck, canvas, cotton, knits and more! We do ",
-    "sku": "LINTA-SHO-030",
+    "sku": "AZ-SHO-030",
     "variants": [
-    { "id": "v-30-1", "title": "Standard Kit", "price": 30, "available": true, "sku": "LINTA-SHO-030-1" },
-    { "id": "v-30-2", "title": "Premium Kit", "price": 48, "available": true, "sku": "LINTA-SHO-030-2" },
-    { "id": "v-30-3", "title": "Refill Bottle", "price": 15, "available": true, "sku": "LINTA-SHO-030-3" }
+    { "id": "v-30-1", "title": "Standard Kit", "price": 30, "available": true, "sku": "AZ-SHO-030-1" },
+    { "id": "v-30-2", "title": "Premium Kit", "price": 48, "available": true, "sku": "AZ-SHO-030-2" },
+    { "id": "v-30-3", "title": "Refill Bottle", "price": 15, "available": true, "sku": "AZ-SHO-030-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -703,11 +703,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/8e1023ddd171442f04fe.jpg", "/images/products/fe832613b948527d60db.jpg"],
     "categorySlug": "shoe-care",
     "description": "For use on: hats, wool, cotton, polyester, felt and more.Our Ultra Delicates Brush has been designed to allow you to care for ultra delicate materials while avoiding damage such as pilling or tearing.The box packaging is constructed from partially recycled material.",
-    "sku": "LINTA-SHO-031",
+    "sku": "AZ-SHO-031",
     "variants": [
-    { "id": "v-31-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "LINTA-SHO-031-1" },
-    { "id": "v-31-2", "title": "Premium Kit", "price": 16, "available": true, "sku": "LINTA-SHO-031-2" },
-    { "id": "v-31-3", "title": "Refill Bottle", "price": 5, "available": true, "sku": "LINTA-SHO-031-3" }
+    { "id": "v-31-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "AZ-SHO-031-1" },
+    { "id": "v-31-2", "title": "Premium Kit", "price": 16, "available": true, "sku": "AZ-SHO-031-2" },
+    { "id": "v-31-3", "title": "Refill Bottle", "price": 5, "available": true, "sku": "AZ-SHO-031-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -726,11 +726,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/16c48e09425231a00625.jpg", "/images/products/9324c4956749c2a0fb16.jpg"],
     "categorySlug": "shoe-care",
     "description": "This product instantly neutralizes odor-causing bacteria to keep fabrics smelling fresh. Sierra Rain is a clean floral scent with a soft, creamy touch, subtle fruit notes, and an earthy, mossy finish—like fresh rain in the mountains.This product enables you to extend the wear time between washes, lessening the frequency of laundering which reduces water and energy use. It can be used on footwear, ",
-    "sku": "LINTA-SHO-032",
+    "sku": "AZ-SHO-032",
     "variants": [
-    { "id": "v-32-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "LINTA-SHO-032-1" },
-    { "id": "v-32-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "LINTA-SHO-032-2" },
-    { "id": "v-32-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "LINTA-SHO-032-3" }
+    { "id": "v-32-1", "title": "Standard Kit", "price": 15, "available": true, "sku": "AZ-SHO-032-1" },
+    { "id": "v-32-2", "title": "Premium Kit", "price": 24, "available": true, "sku": "AZ-SHO-032-2" },
+    { "id": "v-32-3", "title": "Refill Bottle", "price": 7.5, "available": true, "sku": "AZ-SHO-032-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -749,11 +749,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/7b23f8ba9dc8708a5477.jpg", "/images/products/eba0786f4a5b08160641.jpg"],
     "categorySlug": "shoe-care",
     "description": "A faster and gentler way to dry. Our 12' x 12' Premium Microfiber Towel absorbs up to 7 times its weight in water making it highly absorbent and quick-drying. Each microfiber is finer than a strand of human hair resulting in millions of microscopic hooks that captures dirt and dust for a lint-free finish.Composition - Each microfiber is finer than a human hair and is sliced 16 times, resulting in ",
-    "sku": "LINTA-SHO-033",
+    "sku": "AZ-SHO-033",
     "variants": [
-    { "id": "v-33-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "LINTA-SHO-033-1" },
-    { "id": "v-33-2", "title": "Premium Kit", "price": 28.8, "available": true, "sku": "LINTA-SHO-033-2" },
-    { "id": "v-33-3", "title": "Refill Bottle", "price": 9, "available": false, "sku": "LINTA-SHO-033-3" }
+    { "id": "v-33-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "AZ-SHO-033-1" },
+    { "id": "v-33-2", "title": "Premium Kit", "price": 28.8, "available": true, "sku": "AZ-SHO-033-2" },
+    { "id": "v-33-3", "title": "Refill Bottle", "price": 9, "available": true, "sku": "AZ-SHO-033-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -772,11 +772,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b8dfd629a7e88cc522d9.jpg", "/images/products/ed15e5affe2a5acb2491.jpg"],
     "categorySlug": "shoe-care",
     "description": "The hustle and bustle of everyday life calls for a cleaning solution that's ready to perform whenever you need it. Our Quick Clean Kit pairs our Ready-To-Use Foam Cleaner with our soft bristled Delicates Cleaning Brush - the perfect duo to safely deliver a convenient and powerful clean at a moment's notice. For use on: footwear, leather, suede, nubuck, cotton, knits and more  Why We Love This Prod",
-    "sku": "LINTA-SHO-034",
+    "sku": "AZ-SHO-034",
     "variants": [
-    { "id": "v-34-1", "title": "Standard Kit", "price": 20, "available": true, "sku": "LINTA-SHO-034-1" },
-    { "id": "v-34-2", "title": "Premium Kit", "price": 32, "available": true, "sku": "LINTA-SHO-034-2" },
-    { "id": "v-34-3", "title": "Refill Bottle", "price": 10, "available": false, "sku": "LINTA-SHO-034-3" }
+    { "id": "v-34-1", "title": "Standard Kit", "price": 20, "available": true, "sku": "AZ-SHO-034-1" },
+    { "id": "v-34-2", "title": "Premium Kit", "price": 32, "available": true, "sku": "AZ-SHO-034-2" },
+    { "id": "v-34-3", "title": "Refill Bottle", "price": 10, "available": true, "sku": "AZ-SHO-034-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -795,11 +795,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b29961efe480048b6f1f.jpg"],
     "categorySlug": "shoe-care",
     "description": "Our water-based Repel formula is VOC-free and does not contain PFAS, PFOA or PFCs (forever chemicals). It safely creates a durable, breathable barrier that dries clear and effectively protects against liquid and dirt. Repel is safe to use on most absorbent materials including leather, suede, nubuck, canvas, cotton, nylon, knit, woven, mesh and more (Not recommended for unsealed leather or vegetabl",
-    "sku": "LINTA-SHO-035",
+    "sku": "AZ-SHO-035",
     "variants": [
-    { "id": "v-35-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "LINTA-SHO-035-1" },
-    { "id": "v-35-2", "title": "Premium Kit", "price": 28.8, "available": false, "sku": "LINTA-SHO-035-2" },
-    { "id": "v-35-3", "title": "Refill Bottle", "price": 9, "available": true, "sku": "LINTA-SHO-035-3" }
+    { "id": "v-35-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "AZ-SHO-035-1" },
+    { "id": "v-35-2", "title": "Premium Kit", "price": 28.8, "available": true, "sku": "AZ-SHO-035-2" },
+    { "id": "v-35-3", "title": "Refill Bottle", "price": 9, "available": true, "sku": "AZ-SHO-035-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -814,15 +814,15 @@ export const allProducts: Product[] = [
     "title": "Care Kit",
     "slug": "care-kit",
     "handle": "care-kit",
-    "price": 35,
+    "price": 76.99,
     "images": ["/images/products/7b1db83644732e7b6ebc.jpg", "/images/products/b306c89d89fe2ec58651.jpg"],
     "categorySlug": "shoe-care",
     "description": "The Jason Markk Care Kit includes everything you need to care for the things you care most about. Our Ready-to-Use Foam Cleaner is an eco-friendly solution that is precisely pre-mixed with the perfect ratio of cleaning solution to water. Paired with our Premium Cleaning Brush (AKA Delicates Cleaning Brush), you’ll be able to clean and condition delicate materials such as, but not limited to, premi",
-    "sku": "LINTA-SHO-036",
+    "sku": "AZ-SHO-036",
     "variants": [
-    { "id": "v-36-1", "title": "Standard Kit", "price": 35, "available": true, "sku": "LINTA-SHO-036-1" },
-    { "id": "v-36-2", "title": "Premium Kit", "price": 56, "available": true, "sku": "LINTA-SHO-036-2" },
-    { "id": "v-36-3", "title": "Refill Bottle", "price": 17.5, "available": false, "sku": "LINTA-SHO-036-3" }
+    { "id": "v-36-1", "title": "Standard Kit", "price": 76.99, "available": true, "sku": "AZ-SHO-036-1" },
+    { "id": "v-36-2", "title": "Premium Kit", "price": 79.99, "available": true, "sku": "AZ-SHO-036-2" },
+    { "id": "v-36-3", "title": "Refill Bottle", "price": 17.5, "available": true, "sku": "AZ-SHO-036-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -841,11 +841,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/22b14746cbd878074afc.jpg", "/images/products/04cd0bbc53fec8ddb97a.jpg"],
     "categorySlug": "shoe-care",
     "description": "For use on: footwear, durable leather, rubber, plastic and more.  Not recommended for delicate materials such as premium leather, suede, nubuck, cotton, knits and more.  The box packaging is constructed from partially recycled material.",
-    "sku": "LINTA-SHO-037",
+    "sku": "AZ-SHO-037",
     "variants": [
-    { "id": "v-37-1", "title": "Standard Kit", "price": 8, "available": true, "sku": "LINTA-SHO-037-1" },
-    { "id": "v-37-2", "title": "Premium Kit", "price": 12.8, "available": true, "sku": "LINTA-SHO-037-2" },
-    { "id": "v-37-3", "title": "Refill Bottle", "price": 4, "available": true, "sku": "LINTA-SHO-037-3" }
+    { "id": "v-37-1", "title": "Standard Kit", "price": 8, "available": true, "sku": "AZ-SHO-037-1" },
+    { "id": "v-37-2", "title": "Premium Kit", "price": 12.8, "available": true, "sku": "AZ-SHO-037-2" },
+    { "id": "v-37-3", "title": "Refill Bottle", "price": 4, "available": true, "sku": "AZ-SHO-037-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -864,11 +864,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/9a436a54df320f50fa7c.jpg", "/images/products/289e8e63f86ce0a47591.jpg"],
     "categorySlug": "shoe-care",
     "description": "For use on: footwear, handbags, premium leather, suede, nubuck, cotton and more.  Choosing the appropriate cleaning brush for the task at hand should be step number one in the cleaning process. When in doubt, reach for our versatile Delicates Cleaning Brush. It features a luxurious walnut wood handle and soft hog hair bristles.  The box packaging is constructed from partially recycled material.",
-    "sku": "LINTA-SHO-038",
+    "sku": "AZ-SHO-038",
     "variants": [
-    { "id": "v-38-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "LINTA-SHO-038-1" },
-    { "id": "v-38-2", "title": "Premium Kit", "price": 16, "available": false, "sku": "LINTA-SHO-038-2" },
-    { "id": "v-38-3", "title": "Refill Bottle", "price": 5, "available": true, "sku": "LINTA-SHO-038-3" }
+    { "id": "v-38-1", "title": "Standard Kit", "price": 10, "available": true, "sku": "AZ-SHO-038-1" },
+    { "id": "v-38-2", "title": "Premium Kit", "price": 16, "available": true, "sku": "AZ-SHO-038-2" },
+    { "id": "v-38-3", "title": "Refill Bottle", "price": 5, "available": true, "sku": "AZ-SHO-038-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -887,11 +887,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/d3cc7843a2f71ecfc0e9.jpg", "/images/products/6cdb87960c0e7ff23652.jpg"],
     "categorySlug": "shoe-care",
     "description": "Soils and stains are a part of life. When the inevitable happens, reach for our Essential Kit which pairs our concentrated Deep Cleaning Solution with our stiff bristled Durables Cleaning Brush — the perfect duo to safely deliver exceptional cleaning and conditioning for your shoes and more.  4oz Deep Cleaning Solution Jason Markk Deep Cleaning Solution is a high quality, concentrated, penetrating",
-    "sku": "LINTA-SHO-039",
+    "sku": "AZ-SHO-039",
     "variants": [
-    { "id": "v-39-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "LINTA-SHO-039-1" },
-    { "id": "v-39-2", "title": "Premium Kit", "price": 28.8, "available": true, "sku": "LINTA-SHO-039-2" },
-    { "id": "v-39-3", "title": "Refill Bottle", "price": 9, "available": true, "sku": "LINTA-SHO-039-3" }
+    { "id": "v-39-1", "title": "Standard Kit", "price": 18, "available": true, "sku": "AZ-SHO-039-1" },
+    { "id": "v-39-2", "title": "Premium Kit", "price": 28.8, "available": true, "sku": "AZ-SHO-039-2" },
+    { "id": "v-39-3", "title": "Refill Bottle", "price": 9, "available": true, "sku": "AZ-SHO-039-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "jasonmarkk.com" },
@@ -910,11 +910,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/252c1e50c3f0a26c0c1d.png", "/images/products/47e8917c00e7dc34a731.png"],
     "categorySlug": "lint-removers",
     "description": "Pet hair remover for laundry. Reusable, hypoallergenic. Put in washer and dryer.",
-    "sku": "LINTA-LNT-040",
+    "sku": "AZ-LNT-040",
     "variants": [
-    { "id": "v-40-1", "title": "Single Pack", "price": 24.99, "available": true, "sku": "LINTA-LNT-040-1" },
-    { "id": "v-40-2", "title": "Double Pack", "price": 44.98, "available": true, "sku": "LINTA-LNT-040-2" },
-    { "id": "v-40-3", "title": "With Refills", "price": 54.98, "available": false, "sku": "LINTA-LNT-040-3" }
+    { "id": "v-40-1", "title": "Single Pack", "price": 24.99, "available": true, "sku": "AZ-LNT-040-1" },
+    { "id": "v-40-2", "title": "Double Pack", "price": 44.98, "available": true, "sku": "AZ-LNT-040-2" },
+    { "id": "v-40-3", "title": "With Refills", "price": 54.98, "available": true, "sku": "AZ-LNT-040-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "furzapper.com" },
@@ -933,11 +933,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/54acdc3af849163ea4d0.jpg"],
     "categorySlug": "lint-removers",
     "description": "Pet grooming glove for removing excess pet hair. Silicone, hypoallergenic.",
-    "sku": "LINTA-LNT-041",
+    "sku": "AZ-LNT-041",
     "variants": [
-    { "id": "v-41-1", "title": "Single Pack", "price": 12.99, "available": true, "sku": "LINTA-LNT-041-1" },
-    { "id": "v-41-2", "title": "Double Pack", "price": 23.38, "available": false, "sku": "LINTA-LNT-041-2" },
-    { "id": "v-41-3", "title": "With Refills", "price": 28.58, "available": true, "sku": "LINTA-LNT-041-3" }
+    { "id": "v-41-1", "title": "Single Pack", "price": 12.99, "available": true, "sku": "AZ-LNT-041-1" },
+    { "id": "v-41-2", "title": "Double Pack", "price": 23.38, "available": true, "sku": "AZ-LNT-041-2" },
+    { "id": "v-41-3", "title": "With Refills", "price": 28.58, "available": true, "sku": "AZ-LNT-041-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "furzapper.com" },
@@ -956,11 +956,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/d578fe9ace194ae69f46.jpg", "/images/products/8f46a7baca3a9308429c.jpg"],
     "categorySlug": "lint-removers",
     "description": "Portable lint remover sheets. 40 sheets per pack.",
-    "sku": "LINTA-LNT-042",
+    "sku": "AZ-LNT-042",
     "variants": [
-    { "id": "v-42-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "LINTA-LNT-042-1" },
-    { "id": "v-42-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "LINTA-LNT-042-2" },
-    { "id": "v-42-3", "title": "With Refills", "price": 21.98, "available": false, "sku": "LINTA-LNT-042-3" }
+    { "id": "v-42-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "AZ-LNT-042-1" },
+    { "id": "v-42-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "AZ-LNT-042-2" },
+    { "id": "v-42-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "AZ-LNT-042-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "furzapper.com" },
@@ -979,11 +979,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/98836740d7262806e094.jpg", "/images/products/fabf09e9ea0e09ba1e90.jpg"],
     "categorySlug": "lint-removers",
     "description": "Single pack pet hair remover for laundry.",
-    "sku": "LINTA-LNT-043",
+    "sku": "AZ-LNT-043",
     "variants": [
-    { "id": "v-43-1", "title": "Single Pack", "price": 14.99, "available": true, "sku": "LINTA-LNT-043-1" },
-    { "id": "v-43-2", "title": "Double Pack", "price": 26.98, "available": true, "sku": "LINTA-LNT-043-2" },
-    { "id": "v-43-3", "title": "With Refills", "price": 32.98, "available": false, "sku": "LINTA-LNT-043-3" }
+    { "id": "v-43-1", "title": "Single Pack", "price": 14.99, "available": true, "sku": "AZ-LNT-043-1" },
+    { "id": "v-43-2", "title": "Double Pack", "price": 26.98, "available": true, "sku": "AZ-LNT-043-2" },
+    { "id": "v-43-3", "title": "With Refills", "price": 32.98, "available": true, "sku": "AZ-LNT-043-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "furzapper.com" },
@@ -998,15 +998,15 @@ export const allProducts: Product[] = [
     "title": "Special Edition Bundle - 4 FurZappers / 4 LintZappers",
     "slug": "special-edition-bundle-4-furzappers-4-lintzappers",
     "handle": "special-edition-bundle-4-furzappers-4-lintzappers",
-    "price": 49.99,
+    "price": 79.99,
     "images": ["/images/products/ad2b0672caf56ea619d9.png"],
     "categorySlug": "lint-removers",
     "description": "4 FurZappers and 4 LintZapper packs.",
-    "sku": "LINTA-LNT-044",
+    "sku": "AZ-LNT-044",
     "variants": [
-    { "id": "v-44-1", "title": "Single Pack", "price": 49.99, "available": true, "sku": "LINTA-LNT-044-1" },
-    { "id": "v-44-2", "title": "Double Pack", "price": 89.98, "available": false, "sku": "LINTA-LNT-044-2" },
-    { "id": "v-44-3", "title": "With Refills", "price": 109.98, "available": true, "sku": "LINTA-LNT-044-3" }
+    { "id": "v-44-1", "title": "Single Pack", "price": 79.99, "available": true, "sku": "AZ-LNT-044-1" },
+    { "id": "v-44-2", "title": "Double Pack", "price": 89.98, "available": true, "sku": "AZ-LNT-044-2" },
+    { "id": "v-44-3", "title": "With Refills", "price": 109.98, "available": true, "sku": "AZ-LNT-044-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "furzapper.com" },
@@ -1025,11 +1025,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/a5adcf09cee7a86adf10.jpg", "/images/products/d78ffa891b91b67108a6.jpg"],
     "categorySlug": "lint-removers",
     "description": "LRR-90-02-INT Keep it rolling. Refresh your lint roller with ease using Gleener Lint Roller Refills, designed to keep your everyday touch-ups smooth, effective, and effortless. Each refill features strong-grip adhesive sheets that lift lint, dust, and pet hair in a single swipe, helping clothing, furniture, and linens stay clean, fresh, and polished. Designed with straight-cut technology, each she",
-    "sku": "LINTA-LNT-045",
+    "sku": "AZ-LNT-045",
     "variants": [
-    { "id": "v-45-1", "title": "Single Pack", "price": 5.99, "available": true, "sku": "LINTA-LNT-045-1" },
-    { "id": "v-45-2", "title": "Double Pack", "price": 10.78, "available": true, "sku": "LINTA-LNT-045-2" },
-    { "id": "v-45-3", "title": "With Refills", "price": 13.18, "available": true, "sku": "LINTA-LNT-045-3" }
+    { "id": "v-45-1", "title": "Single Pack", "price": 5.99, "available": true, "sku": "AZ-LNT-045-1" },
+    { "id": "v-45-2", "title": "Double Pack", "price": 10.78, "available": true, "sku": "AZ-LNT-045-2" },
+    { "id": "v-45-3", "title": "With Refills", "price": 13.18, "available": true, "sku": "AZ-LNT-045-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -1048,11 +1048,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b78eea2b1d2a9b557660.jpg", "/images/products/52a1f73ec0b9c8c77375.jpg"],
     "categorySlug": "lint-removers",
     "description": "LR-90-INT Love your look. Roll away lint, dust, and pet hair with ease. Designed for everyday use, the Gleener Lint Roller features strong-grip adhesive sheets that lift debris in a single swipe, leaving clothing, furniture, and linens looking fresh and polished. The ergonomic handle includes a comfortable thumb indent for a secure, natural grip, making each swipe feel smooth and controlled. Thoug",
-    "sku": "LINTA-LNT-046",
+    "sku": "AZ-LNT-046",
     "variants": [
-    { "id": "v-46-1", "title": "Single Pack", "price": 5.99, "available": true, "sku": "LINTA-LNT-046-1" },
-    { "id": "v-46-2", "title": "Double Pack", "price": 10.78, "available": true, "sku": "LINTA-LNT-046-2" },
-    { "id": "v-46-3", "title": "With Refills", "price": 13.18, "available": true, "sku": "LINTA-LNT-046-3" }
+    { "id": "v-46-1", "title": "Single Pack", "price": 5.99, "available": true, "sku": "AZ-LNT-046-1" },
+    { "id": "v-46-2", "title": "Double Pack", "price": 10.78, "available": true, "sku": "AZ-LNT-046-2" },
+    { "id": "v-46-3", "title": "With Refills", "price": 13.18, "available": true, "sku": "AZ-LNT-046-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "gleener.com" },
@@ -1071,11 +1071,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/f18c22b5c21129d58ac0.jpg", "/images/products/ce46b8d6994b82f638c3.jpg"],
     "categorySlug": "lint-removers",
     "description": "One brush and it's clean: One swipe to clean: This versatile roller lint remover is your ultimate home cleaning assistant, designed for unlimited use. No fear of narrow gaps: Deep cleaning design: With its 90° folding capability, this roller effectively reaches and cleans even the most confined spaces. Bigger, wider, and stickier: Extra-wide cleaning path: At 19cm/7.4in, this roller provides doubl",
-    "sku": "LINTA-LNT-047",
+    "sku": "AZ-LNT-047",
     "variants": [
-    { "id": "v-47-1", "title": "Single Pack", "price": 23.99, "available": true, "sku": "LINTA-LNT-047-1" },
-    { "id": "v-47-2", "title": "Double Pack", "price": 43.18, "available": false, "sku": "LINTA-LNT-047-2" },
-    { "id": "v-47-3", "title": "With Refills", "price": 52.78, "available": false, "sku": "LINTA-LNT-047-3" }
+    { "id": "v-47-1", "title": "Single Pack", "price": 23.99, "available": true, "sku": "AZ-LNT-047-1" },
+    { "id": "v-47-2", "title": "Double Pack", "price": 43.18, "available": true, "sku": "AZ-LNT-047-2" },
+    { "id": "v-47-3", "title": "With Refills", "price": 52.78, "available": true, "sku": "AZ-LNT-047-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1094,11 +1094,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/8ba216d9df34520ce2e0.jpg", "/images/products/7fcef9d195c1f499946c.jpg"],
     "categorySlug": "lint-removers",
     "description": "Effortless On-the-Go Cleaning: This compact lint roller is your perfect travel companion, swiftly eliminating pet hair, lint, fuzz, and dust from both clothing and furniture. Its size and portability make it an essential time-saver, ensuring you always look your best.' Long-lasting and Eco-Conscious: With 5 refills totaling 150 sheets, this lint roller delivers extended use. Crafted from durable p",
-    "sku": "LINTA-LNT-048",
+    "sku": "AZ-LNT-048",
     "variants": [
-    { "id": "v-48-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "LINTA-LNT-048-1" },
-    { "id": "v-48-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "LINTA-LNT-048-2" },
-    { "id": "v-48-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "LINTA-LNT-048-3" }
+    { "id": "v-48-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "AZ-LNT-048-1" },
+    { "id": "v-48-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "AZ-LNT-048-2" },
+    { "id": "v-48-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "AZ-LNT-048-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1117,11 +1117,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c44e5b2154d6ce9741ac.jpg", "/images/products/39ecc2bb5abbdbe88fe1.jpg"],
     "categorySlug": "lint-removers",
     "description": "SIZE: 10.24 x 1.34 x 1.46 inches. PREMIUM MATERIALS: This garment brush is expertly made with a solid beech wood body and genuine boar bristles. Keep your clothes looking pristine. The boar bristles, though gentle, are highly effective at removing lint, fuzz, and other loose particles. This simple step will significantly improve the appearance and durability of your clothing. Not suitable for very",
-    "sku": "LINTA-LNT-049",
+    "sku": "AZ-LNT-049",
     "variants": [
-    { "id": "v-49-1", "title": "Single Pack", "price": 17.99, "available": true, "sku": "LINTA-LNT-049-1" },
-    { "id": "v-49-2", "title": "Double Pack", "price": 32.38, "available": true, "sku": "LINTA-LNT-049-2" },
-    { "id": "v-49-3", "title": "With Refills", "price": 39.58, "available": true, "sku": "LINTA-LNT-049-3" }
+    { "id": "v-49-1", "title": "Single Pack", "price": 17.99, "available": true, "sku": "AZ-LNT-049-1" },
+    { "id": "v-49-2", "title": "Double Pack", "price": 32.38, "available": true, "sku": "AZ-LNT-049-2" },
+    { "id": "v-49-3", "title": "With Refills", "price": 39.58, "available": true, "sku": "AZ-LNT-049-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1140,11 +1140,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/f2abe907a772ddd37fe5.jpg", "/images/products/73c00ac3fd578394047a.jpg"],
     "categorySlug": "lint-removers",
     "description": "🌿  🌿【Widely Use】lint remover keeps lint, fuzz, dust, dandruff away from your bedding, upholstery, furniture, carpet, curtain, car seat and even clothing. Your house cleaner expert will meet all your needs, no more lint. 🌿【Easy to Use】Fur remover is quite easy to use. Follow the arrow on the handle to pick up lint and hair, the opposite direction to expel what you want to get rid of. Pls. Use on",
-    "sku": "LINTA-LNT-050",
+    "sku": "AZ-LNT-050",
     "variants": [
-    { "id": "v-50-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "LINTA-LNT-050-1" },
-    { "id": "v-50-2", "title": "Double Pack", "price": 17.98, "available": false, "sku": "LINTA-LNT-050-2" },
-    { "id": "v-50-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "LINTA-LNT-050-3" }
+    { "id": "v-50-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "AZ-LNT-050-1" },
+    { "id": "v-50-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "AZ-LNT-050-2" },
+    { "id": "v-50-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "AZ-LNT-050-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1163,11 +1163,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/ccc8638725f113550d8b.jpg", "/images/products/e41b15332a1fd20a7cf2.jpg"],
     "categorySlug": "lint-removers",
     "description": "🌿Ideal for Pet Owners: Perfect for pet owners, it easily removes cat and dog hair from various fabrics, including wool, cotton, and blends. It can also be kept in the car for convenient pet hair removal. This lint brush for pet hair is a must-have for any pet owner. 🌿 Larger Brush Head: The brush head features a 7.5cm larger surface area, making it suitable not only for removing pet hair from cl",
-    "sku": "LINTA-LNT-051",
+    "sku": "AZ-LNT-051",
     "variants": [
-    { "id": "v-51-1", "title": "Single Pack", "price": 17.99, "available": true, "sku": "LINTA-LNT-051-1" },
-    { "id": "v-51-2", "title": "Double Pack", "price": 32.38, "available": true, "sku": "LINTA-LNT-051-2" },
-    { "id": "v-51-3", "title": "With Refills", "price": 39.58, "available": true, "sku": "LINTA-LNT-051-3" }
+    { "id": "v-51-1", "title": "Single Pack", "price": 17.99, "available": true, "sku": "AZ-LNT-051-1" },
+    { "id": "v-51-2", "title": "Double Pack", "price": 32.38, "available": true, "sku": "AZ-LNT-051-2" },
+    { "id": "v-51-3", "title": "With Refills", "price": 39.58, "available": true, "sku": "AZ-LNT-051-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1186,11 +1186,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/9fc9f2e3c4d08d5f58ff.jpg", "/images/products/bb0634a243a06ab2b8f5.jpg"],
     "categorySlug": "lint-removers",
     "description": "🌿 Efficient Double-Sided Brush Head: Our lint brush features a dual-sided design with soft velvet fabric. Providing a wider contact area with fabrics, making it easier to remove dust, hair, and lint from clothing, furniture, and car seats. It outperforms other lint brushes by 25%. 🌿 Ergonomic Handle Design: The lint brush for clothes is designed with ergonomics in mind. The sturdy handle ensures",
-    "sku": "LINTA-LNT-052",
+    "sku": "AZ-LNT-052",
     "variants": [
-    { "id": "v-52-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "LINTA-LNT-052-1" },
-    { "id": "v-52-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "LINTA-LNT-052-2" },
-    { "id": "v-52-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "LINTA-LNT-052-3" }
+    { "id": "v-52-1", "title": "Single Pack", "price": 9.99, "available": true, "sku": "AZ-LNT-052-1" },
+    { "id": "v-52-2", "title": "Double Pack", "price": 17.98, "available": true, "sku": "AZ-LNT-052-2" },
+    { "id": "v-52-3", "title": "With Refills", "price": 21.98, "available": true, "sku": "AZ-LNT-052-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1209,11 +1209,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/a229f72ef5c2c04d8457.png", "/images/products/a6eefad245890621c369.png"],
     "categorySlug": "lint-removers",
     "description": "out this item  ✅ Reusable and Comfortable Handle: Compared to standard plastic handles, Our lint roller for pet hair features an ergonomic grip covered in soft silicone for comfortable use. Embrace eco-friendly living with our reusable lent roller, minimizing plastic waste while keeping your belongings lint-free. ✅ Multi-purpose use: The sticky pet hair roller is perfect for removing pet hair, lin",
-    "sku": "LINTA-LNT-053",
+    "sku": "AZ-LNT-053",
     "variants": [
-    { "id": "v-53-1", "title": "Single Pack", "price": 11.99, "available": true, "sku": "LINTA-LNT-053-1" },
-    { "id": "v-53-2", "title": "Double Pack", "price": 21.58, "available": true, "sku": "LINTA-LNT-053-2" },
-    { "id": "v-53-3", "title": "With Refills", "price": 26.38, "available": true, "sku": "LINTA-LNT-053-3" }
+    { "id": "v-53-1", "title": "Single Pack", "price": 11.99, "available": true, "sku": "AZ-LNT-053-1" },
+    { "id": "v-53-2", "title": "Double Pack", "price": 21.58, "available": true, "sku": "AZ-LNT-053-2" },
+    { "id": "v-53-3", "title": "With Refills", "price": 26.38, "available": true, "sku": "AZ-LNT-053-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1232,11 +1232,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/248c44e8750b0037e877.jpg", "/images/products/ef11895dc5a2dbebffef.jpg"],
     "categorySlug": "lint-removers",
     "description": "✅ Effective double-sided nap: Our lint remover brush features a double-sided nap that quickly and easily removes lint, dust, and debris from any fabric. Perfect for anyone looking to keep their clothing and furniture looking fresh and new. ✅ Ergonomically designed handle: The handle of our lint brushes for clothes is ergonomically designed for optimal comfort and ease of use, making it a pleasure ",
-    "sku": "LINTA-LNT-054",
+    "sku": "AZ-LNT-054",
     "variants": [
-    { "id": "v-54-1", "title": "Single Pack", "price": 13.99, "available": true, "sku": "LINTA-LNT-054-1" },
-    { "id": "v-54-2", "title": "Double Pack", "price": 25.18, "available": true, "sku": "LINTA-LNT-054-2" },
-    { "id": "v-54-3", "title": "With Refills", "price": 30.78, "available": false, "sku": "LINTA-LNT-054-3" }
+    { "id": "v-54-1", "title": "Single Pack", "price": 13.99, "available": true, "sku": "AZ-LNT-054-1" },
+    { "id": "v-54-2", "title": "Double Pack", "price": 25.18, "available": true, "sku": "AZ-LNT-054-2" },
+    { "id": "v-54-3", "title": "With Refills", "price": 30.78, "available": true, "sku": "AZ-LNT-054-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "vasson.com" },
@@ -1255,11 +1255,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c3696ad38f8caeaa3eac.png", "/images/products/911a32f1d195bdf5dd82.png"],
     "categorySlug": "travel-kits",
     "description": "Freshness that lasts up to 12 weeks. Boost your laundry with a clean, uplifting scent, powered by one plant-based ingredient expertly blended with fine fragrance. Pairs perfectly with your detergent sheets.",
-    "sku": "LINTA-TRA-055",
+    "sku": "AZ-TRA-055",
     "variants": [
-    { "id": "v-55-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "LINTA-TRA-055-1" },
-    { "id": "v-55-2", "title": "Complete Kit", "price": 11.25, "available": false, "sku": "LINTA-TRA-055-2" },
-    { "id": "v-55-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "LINTA-TRA-055-3" }
+    { "id": "v-55-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "AZ-TRA-055-1" },
+    { "id": "v-55-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "AZ-TRA-055-2" },
+    { "id": "v-55-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "AZ-TRA-055-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1278,11 +1278,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/77e9951f55de9f1194d5.png", "/images/products/4704be82a57c32c99579.png"],
     "categorySlug": "travel-kits",
     "description": "Elevate your laundry and self-care care routine with our plant-based in-wash scent boosters. The perfect compliment to our best selling laundry detergent sheets.  A blend of soothing lavender and eucalyptus with crisp rosemary and peppermint, grounded by cedarwood, musk, and patchouli for a fresh, balanced finish.Thoughtfully designed for both you and the planet, our formulation is non-toxic, chem",
-    "sku": "LINTA-TRA-056",
+    "sku": "AZ-TRA-056",
     "variants": [
-    { "id": "v-56-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "LINTA-TRA-056-1" },
-    { "id": "v-56-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "LINTA-TRA-056-2" },
-    { "id": "v-56-3", "title": "Refill Pack", "price": 4.5, "available": false, "sku": "LINTA-TRA-056-3" }
+    { "id": "v-56-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "AZ-TRA-056-1" },
+    { "id": "v-56-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "AZ-TRA-056-2" },
+    { "id": "v-56-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "AZ-TRA-056-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1301,11 +1301,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/b712df58d2392de6c7e3.png", "/images/products/520e5bc1045f380e037c.png"],
     "categorySlug": "travel-kits",
     "description": "Elevate your laundry and self-care care routine with our plant-based in-wash scent boosters. The perfect compliment to our best selling laundry detergent sheets.  Infuse your linens with saffron, amber, and jasmine over smooth woods and musk, creating a timeless glow of comfort and elegance.Thoughtfully designed for both you and the planet, our formulation is non-toxic, chemical-free and contained",
-    "sku": "LINTA-TRA-057",
+    "sku": "AZ-TRA-057",
     "variants": [
-    { "id": "v-57-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "LINTA-TRA-057-1" },
-    { "id": "v-57-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "LINTA-TRA-057-2" },
-    { "id": "v-57-3", "title": "Refill Pack", "price": 4.5, "available": false, "sku": "LINTA-TRA-057-3" }
+    { "id": "v-57-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "AZ-TRA-057-1" },
+    { "id": "v-57-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "AZ-TRA-057-2" },
+    { "id": "v-57-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "AZ-TRA-057-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1324,11 +1324,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/398b0297bf42c02d161d.jpg", "/images/products/1ecc3e6b883d3a16691e.jpg"],
     "categorySlug": "travel-kits",
     "description": "🏆  Awarded 'Best Eco-Friendly Laundry Detergent' by Better Homes &amp; Gardens    Looking for a sustainable, travel-friendly laundry solution?  Want to test out our detergent before committing to a full box? This is the size for you.  Kind Laundry Soap Sheets are:  Lightweight and paper thin for easy packing Liquid-free and TSA/customs friendly  Eco-friendly, nontoxic, and biodegradable  Award-wi",
-    "sku": "LINTA-TRA-058",
+    "sku": "AZ-TRA-058",
     "variants": [
-    { "id": "v-58-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "LINTA-TRA-058-1" },
-    { "id": "v-58-2", "title": "Complete Kit", "price": 6.75, "available": false, "sku": "LINTA-TRA-058-2" },
-    { "id": "v-58-3", "title": "Refill Pack", "price": 2.7, "available": false, "sku": "LINTA-TRA-058-3" }
+    { "id": "v-58-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "AZ-TRA-058-1" },
+    { "id": "v-58-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "AZ-TRA-058-2" },
+    { "id": "v-58-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "AZ-TRA-058-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1347,11 +1347,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/acd45e522497a18ff33b.jpg", "/images/products/bb00863542b89e4b1936.jpg"],
     "categorySlug": "travel-kits",
     "description": "🏆  Awarded 'Best Eco-Friendly Laundry Detergent' by Better Homes &amp; Gardens    Looking for a sustainable, travel-friendly laundry solution?  Want to test out our detergent before committing to a full box? This is the size for you.  Kind Laundry Soap Sheets are:  Lightweight and paper thin for easy packing Liquid-free and TSA/customs friendly  Eco-friendly, nontoxic, and biodegradable  Award-wi",
-    "sku": "LINTA-TRA-059",
+    "sku": "AZ-TRA-059",
     "variants": [
-    { "id": "v-59-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "LINTA-TRA-059-1" },
-    { "id": "v-59-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "LINTA-TRA-059-2" },
-    { "id": "v-59-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "LINTA-TRA-059-3" }
+    { "id": "v-59-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "AZ-TRA-059-1" },
+    { "id": "v-59-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "AZ-TRA-059-2" },
+    { "id": "v-59-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "AZ-TRA-059-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1370,11 +1370,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/c0f52f3ddc2c7c2b7a6e.jpg"],
     "categorySlug": "travel-kits",
     "description": "🏆  Awarded 'Best Eco-Friendly Laundry Detergent' by Better Homes &amp; Gardens    Looking for a sustainable, travel-friendly laundry solution?  Want to test out our detergent before committing to a full box? This is the size for you.  Kind Laundry Soap Sheets are:  Lightweight and paper thin for easy packing Liquid-free and TSA/customs friendly  Eco-friendly, nontoxic, and biodegradable  Award-wi",
-    "sku": "LINTA-TRA-060",
+    "sku": "AZ-TRA-060",
     "variants": [
-    { "id": "v-60-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "LINTA-TRA-060-1" },
-    { "id": "v-60-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "LINTA-TRA-060-2" },
-    { "id": "v-60-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "LINTA-TRA-060-3" }
+    { "id": "v-60-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "AZ-TRA-060-1" },
+    { "id": "v-60-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "AZ-TRA-060-2" },
+    { "id": "v-60-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "AZ-TRA-060-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1393,11 +1393,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/4473ad47fff3208d79e4.jpg"],
     "categorySlug": "travel-kits",
     "description": "🏆  Awarded 'Best Eco-Friendly Laundry Detergent' by Better Homes &amp; Gardens    Looking for a sustainable, travel-friendly laundry solution?  Want to test out our detergent before committing to a full box? This is the size for you.  Kind Laundry Soap Sheets are:  Lightweight and paper thin for easy packing Liquid-free and TSA/customs friendly  Eco-friendly, nontoxic, and biodegradable  Award-wi",
-    "sku": "LINTA-TRA-061",
+    "sku": "AZ-TRA-061",
     "variants": [
-    { "id": "v-61-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "LINTA-TRA-061-1" },
-    { "id": "v-61-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "LINTA-TRA-061-2" },
-    { "id": "v-61-3", "title": "Refill Pack", "price": 2.7, "available": false, "sku": "LINTA-TRA-061-3" }
+    { "id": "v-61-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "AZ-TRA-061-1" },
+    { "id": "v-61-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "AZ-TRA-061-2" },
+    { "id": "v-61-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "AZ-TRA-061-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1416,11 +1416,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/f520bc98cf5cd1180d00.png", "/images/products/844ce949ddfa4ea93277.png"],
     "categorySlug": "travel-kits",
     "description": "Elevate your laundry and self-care care routine with our plant-based in-wash scent boosters. The perfect compliment to our best selling laundry detergent sheets. Our Wood Haven signature scent offers a sophisticated aroma of cardamom, frankincense and carrot oils.Thoughtfully designed for both you and the planet, our formulation is non-toxic, chemical-free and contained in 100% recyclable packagin",
-    "sku": "LINTA-TRA-062",
+    "sku": "AZ-TRA-062",
     "variants": [
-    { "id": "v-62-1", "title": "Basic Kit", "price": 3.5, "available": true, "sku": "LINTA-TRA-062-1" },
-    { "id": "v-62-2", "title": "Complete Kit", "price": 5.25, "available": false, "sku": "LINTA-TRA-062-2" },
-    { "id": "v-62-3", "title": "Refill Pack", "price": 2.1, "available": true, "sku": "LINTA-TRA-062-3" }
+    { "id": "v-62-1", "title": "Basic Kit", "price": 3.5, "available": true, "sku": "AZ-TRA-062-1" },
+    { "id": "v-62-2", "title": "Complete Kit", "price": 5.25, "available": true, "sku": "AZ-TRA-062-2" },
+    { "id": "v-62-3", "title": "Refill Pack", "price": 2.1, "available": true, "sku": "AZ-TRA-062-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1439,11 +1439,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/e07b37b57f7522f191a8.jpg", "/images/products/c59da943a8eeda96ebe6.png"],
     "categorySlug": "travel-kits",
     "description": "Freshness that lasts up to 12 weeks. Boost your laundry with a clean, uplifting scent, powered by one plant-based ingredient expertly blended with fine fragrance. Pairs perfectly with your detergent sheets.",
-    "sku": "LINTA-TRA-063",
+    "sku": "AZ-TRA-063",
     "variants": [
-    { "id": "v-63-1", "title": "Basic Kit", "price": 19.99, "available": true, "sku": "LINTA-TRA-063-1" },
-    { "id": "v-63-2", "title": "Complete Kit", "price": 29.98, "available": true, "sku": "LINTA-TRA-063-2" },
-    { "id": "v-63-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "LINTA-TRA-063-3" }
+    { "id": "v-63-1", "title": "Basic Kit", "price": 19.99, "available": true, "sku": "AZ-TRA-063-1" },
+    { "id": "v-63-2", "title": "Complete Kit", "price": 29.98, "available": true, "sku": "AZ-TRA-063-2" },
+    { "id": "v-63-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "AZ-TRA-063-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1462,11 +1462,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/032f959efbef5db82fe3.jpg"],
     "categorySlug": "travel-kits",
     "description": "Leaping Bunny Certified   Secure Payment  7-day return guarantee    PRODUCT HIGHLIGHTS: Kind Laundry Detergent Sheets is a zero-waste and safer laundry alternative to your traditional laundry detergents that come in heavy bulky plastic jugs and contain up to 20+ toxic ingredients. Our pre-measured sheets are made with only 4 simple ingredients but still packs strong cleaning power. Just simpl",
-    "sku": "LINTA-TRA-064",
+    "sku": "AZ-TRA-064",
     "variants": [
-    { "id": "v-64-1", "title": "Basic Kit", "price": 225, "available": true, "sku": "LINTA-TRA-064-1" },
-    { "id": "v-64-2", "title": "Complete Kit", "price": 337.5, "available": true, "sku": "LINTA-TRA-064-2" },
-    { "id": "v-64-3", "title": "Refill Pack", "price": 135, "available": false, "sku": "LINTA-TRA-064-3" }
+    { "id": "v-64-1", "title": "Basic Kit", "price": 225, "available": true, "sku": "AZ-TRA-064-1" },
+    { "id": "v-64-2", "title": "Complete Kit", "price": 337.5, "available": true, "sku": "AZ-TRA-064-2" },
+    { "id": "v-64-3", "title": "Refill Pack", "price": 135, "available": true, "sku": "AZ-TRA-064-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1485,11 +1485,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/dc00adf40b90b257ce4b.jpg"],
     "categorySlug": "travel-kits",
     "description": "Boost your laundry and invigorate your senses with our Ocean Breeze In-Wash Scent Boosters. A clean, fresh scent that lasts for up to 12-weeks, our scent boosters offer an aroma of fresh florals with a hint of citrus.Used in combination with our best-selling detergent sheets, our scent-boosters are made with only one plant-based ingredient, corn and beautifully blended with fine fragrance",
-    "sku": "LINTA-TRA-065",
+    "sku": "AZ-TRA-065",
     "variants": [
-    { "id": "v-65-1", "title": "Basic Kit", "price": 19.99, "available": true, "sku": "LINTA-TRA-065-1" },
-    { "id": "v-65-2", "title": "Complete Kit", "price": 29.98, "available": true, "sku": "LINTA-TRA-065-2" },
-    { "id": "v-65-3", "title": "Refill Pack", "price": 11.99, "available": false, "sku": "LINTA-TRA-065-3" }
+    { "id": "v-65-1", "title": "Basic Kit", "price": 19.99, "available": true, "sku": "AZ-TRA-065-1" },
+    { "id": "v-65-2", "title": "Complete Kit", "price": 29.98, "available": true, "sku": "AZ-TRA-065-2" },
+    { "id": "v-65-3", "title": "Refill Pack", "price": 11.99, "available": true, "sku": "AZ-TRA-065-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1508,11 +1508,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/9ee0bd7cc1996e6b8288.png"],
     "categorySlug": "travel-kits",
     "description": "Elevate your laundry and self-care care routine with our plant-based in-wash scent boosters. The perfect compliment to our best selling laundry detergent sheets. Our Wood Haven signature scent offers a sophisticated aroma of cardamom, frankincense and carrot oils.Thoughtfully designed for both you and the planet, our formulation is non-toxic, chemical-free and contained in 100% recyclable packagin",
-    "sku": "LINTA-TRA-066",
+    "sku": "AZ-TRA-066",
     "variants": [
-    { "id": "v-66-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "LINTA-TRA-066-1" },
-    { "id": "v-66-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "LINTA-TRA-066-2" },
-    { "id": "v-66-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "LINTA-TRA-066-3" }
+    { "id": "v-66-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "AZ-TRA-066-1" },
+    { "id": "v-66-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "AZ-TRA-066-2" },
+    { "id": "v-66-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "AZ-TRA-066-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1531,11 +1531,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/59dd0283e84c508da898.png", "/images/products/a2708df844d4e6fd5797.png"],
     "categorySlug": "travel-kits",
     "description": "Elevate your laundry and self-care care routine with our plant-based in-wash scent boosters. The perfect compliment to our best selling laundry detergent sheets. Our Wood Haven signature scent offers a sophisticated aroma of cardamom, frankincense and carrot oils.Thoughtfully designed for both you and the planet, our formulation is non-toxic, chemical-free and contained in 100% recyclable packagin",
-    "sku": "LINTA-TRA-067",
+    "sku": "AZ-TRA-067",
     "variants": [
-    { "id": "v-67-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "LINTA-TRA-067-1" },
-    { "id": "v-67-2", "title": "Complete Kit", "price": 11.25, "available": false, "sku": "LINTA-TRA-067-2" },
-    { "id": "v-67-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "LINTA-TRA-067-3" }
+    { "id": "v-67-1", "title": "Basic Kit", "price": 7.5, "available": true, "sku": "AZ-TRA-067-1" },
+    { "id": "v-67-2", "title": "Complete Kit", "price": 11.25, "available": true, "sku": "AZ-TRA-067-2" },
+    { "id": "v-67-3", "title": "Refill Pack", "price": 4.5, "available": true, "sku": "AZ-TRA-067-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1554,11 +1554,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/3c009a60bcee6c070b9a.jpg", "/images/products/a9a119633748d2972509.jpg"],
     "categorySlug": "travel-kits",
     "description": "Kind Laundry’s Travel Size Vegan Stain Remover Bar is perfect for traveling. It’s lightweight and liquid-free, so it’s easy to pack and won’t make a mess in your bag.It's also safe for hand-washing your delicates in the sink or bowl for effortless stain removal.Our specialized formula uses natural surfactants to lift away the proteins and fats clinging to your clothes. Simple, painless, and chemic",
-    "sku": "LINTA-TRA-068",
+    "sku": "AZ-TRA-068",
     "variants": [
-    { "id": "v-68-1", "title": "Basic Kit", "price": 3.5, "available": true, "sku": "LINTA-TRA-068-1" },
-    { "id": "v-68-2", "title": "Complete Kit", "price": 5.25, "available": true, "sku": "LINTA-TRA-068-2" },
-    { "id": "v-68-3", "title": "Refill Pack", "price": 2.1, "available": true, "sku": "LINTA-TRA-068-3" }
+    { "id": "v-68-1", "title": "Basic Kit", "price": 3.5, "available": true, "sku": "AZ-TRA-068-1" },
+    { "id": "v-68-2", "title": "Complete Kit", "price": 5.25, "available": true, "sku": "AZ-TRA-068-2" },
+    { "id": "v-68-3", "title": "Refill Pack", "price": 2.1, "available": true, "sku": "AZ-TRA-068-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
@@ -1577,11 +1577,11 @@ export const allProducts: Product[] = [
     "images": ["/images/products/a6b70e49d3f40c147aef.jpg", "/images/products/7720684c92eba70657d5.jpg"],
     "categorySlug": "travel-kits",
     "description": "Leaping Bunny Certified   Secure Payment  7-day return guarantee     🏆  Awarded 'Best Eco-Friendly Laundry Detergent' by Better Homes &amp; Gardens   PRODUCT HIGHLIGHTS: Whether traveling abroad, camping, or just out for an overnight trip, bring along our Kind Laundry Travel Pack everywhere you go and get rid of those unforeseen accidental stains. With its thin envelope size, you can practic",
-    "sku": "LINTA-TRA-069",
+    "sku": "AZ-TRA-069",
     "variants": [
-    { "id": "v-69-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "LINTA-TRA-069-1" },
-    { "id": "v-69-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "LINTA-TRA-069-2" },
-    { "id": "v-69-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "LINTA-TRA-069-3" }
+    { "id": "v-69-1", "title": "Basic Kit", "price": 4.5, "available": true, "sku": "AZ-TRA-069-1" },
+    { "id": "v-69-2", "title": "Complete Kit", "price": 6.75, "available": true, "sku": "AZ-TRA-069-2" },
+    { "id": "v-69-3", "title": "Refill Pack", "price": 2.7, "available": true, "sku": "AZ-TRA-069-3" }
     ],
     "materials": ["As described"],
     "specs": { "Source": "kindlaundry.com" },
